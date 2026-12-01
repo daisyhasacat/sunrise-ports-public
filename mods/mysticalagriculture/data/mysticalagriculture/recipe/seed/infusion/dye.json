@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:dye_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "mysticalagriculture:dye_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "mysticalagriculture:dye_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "mysticalagriculture:dye_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:dye_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "mysticalagriculture:dye_agglomeratio",
+    "mysticalagriculture:prudentium_essence",
+    "mysticalagriculture:dye_agglomeratio",
+    "mysticalagriculture:prudentium_essence",
+    "mysticalagriculture:dye_agglomeratio",
+    "mysticalagriculture:prudentium_essence",
+    "mysticalagriculture:dye_agglomeratio",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

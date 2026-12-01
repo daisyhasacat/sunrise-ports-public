@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/electrum"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/electrum"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/electrum"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/electrum"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/electrum"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:electrum_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#c:ingots/electrum",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/electrum",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/electrum",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/electrum",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/steel"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/steel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:steel_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#c:ingots/steel",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/steel",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/steel",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/steel",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

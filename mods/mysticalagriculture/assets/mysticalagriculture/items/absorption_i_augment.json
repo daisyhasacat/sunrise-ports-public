@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/absorption_i_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -5718076
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -6446427
+      }
+    ]
+  }
+}

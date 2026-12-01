@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#chisel:marble",
+      "required": false
+    },
+    {
+      "id": "astralsorcery:marble_raw",
+      "required": false
+    }
+  ]
+}

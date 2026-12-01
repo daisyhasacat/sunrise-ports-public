@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:nether_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:nether_essence"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "mysticalagriculture:nether_crop",
+        "state": {
+          "age": "7"
+        }
+      }
+    }
+  ]
+}

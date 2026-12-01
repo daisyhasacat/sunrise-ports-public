@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:rose_bush"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    12,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:rose_bush",
+      "count": 12
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "minecraft:thorns",
+  "name": "enchantment.minecraft.thorns",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:thorns": 1
+      }
+    }
+  }
+}

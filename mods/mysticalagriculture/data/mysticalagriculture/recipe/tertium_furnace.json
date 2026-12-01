@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "IFI",
+    " B "
+  ],
+  "key": {
+    "E": "mysticalagriculture:tertium_essence",
+    "I": "mysticalagriculture:tertium_ingot",
+    "F": "mysticalagriculture:prudentium_furnace",
+    "B": "mysticalagriculture:tertium_block"
+  },
+  "result": {
+    "id": "mysticalagriculture:tertium_furnace"
+  }
+}

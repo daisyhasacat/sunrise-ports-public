@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    12,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:magma_cream",
+      "count": 12
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "minecraft:fire_protection",
+  "name": "enchantment.minecraft.fire_protection",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:fire_protection": 1
+      }
+    }
+  }
+}

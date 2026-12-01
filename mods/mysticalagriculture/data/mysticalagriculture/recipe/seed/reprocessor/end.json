@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:end_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:end_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:end_seeds"
+  ]
+}

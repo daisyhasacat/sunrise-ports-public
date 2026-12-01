@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:pig_essence"
+  },
+  "count": 12,
+  "entities": [
+    {
+      "entity": "minecraft:pig",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:pig_essence",
+    "count": 12
+  },
+  "eggs": [
+    {
+      "id": "minecraft:pig_spawn_egg"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"c": "minecraft:crying_obsidian",
+		"d": "minecraft:amethyst_block"
+	},
+	"pattern": [
+		"dcd",
+		"c c",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:5_to_6"
+	}
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SIS",
+    "SIS",
+    "SIS"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "S": "mysticalagriculture:prosperity_shard"
+  },
+  "result": {
+    "id": "mysticalagriculture:unattuned_augment"
+  }
+}

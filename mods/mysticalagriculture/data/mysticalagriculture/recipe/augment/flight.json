@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:flight_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:nether_star",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:nether_star",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:nether_star",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:nether_star",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

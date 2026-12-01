@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/uranium"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/uranium"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/uranium"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/uranium"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/uranium"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:uranium_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#c:ingots/uranium",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/uranium",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/uranium",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/uranium",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

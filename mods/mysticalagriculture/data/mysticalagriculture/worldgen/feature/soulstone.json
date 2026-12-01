@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:ore",
+  "size": 64,
+  "discard_chance_on_air_exposure": 0.0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:random_block_match",
+        "block": "minecraft:netherrack",
+        "probability": 0.05
+      },
+      "state": "mysticalagriculture:soulium_ore"
+    },
+    {
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:netherrack"
+      },
+      "state": "mysticalagriculture:soulstone"
+    }
+  ]
+}

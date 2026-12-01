@@ -1,0 +1,64 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "pneumaticcraft"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/compressed_iron"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/compressed_iron"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/compressed_iron"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/compressed_iron"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "tag": "c:ingots/compressed_iron"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:compressed_iron_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#c:ingots/compressed_iron",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/compressed_iron",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/compressed_iron",
+    "mysticalagriculture:imperium_essence",
+    "#c:ingots/compressed_iron",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

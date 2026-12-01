@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/health_boost_ii_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -12901084
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -3767154
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:arrow"
+  },
+  "output": {
+    "type": "mysticalagriculture:skeleton",
+    "souls": 0.1
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:skeleton",
+        "Souls": 0.1
+      }
+    }
+  },
+  "show": [
+    "minecraft:arrow"
+  ]
+}

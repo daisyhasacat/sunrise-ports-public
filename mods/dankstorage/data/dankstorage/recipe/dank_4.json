@@ -1,0 +1,17 @@
+{
+	"type": "dankstorage:upgrade",
+	"category": "equipment",
+	"key": {
+		"b": "dankstorage:dank_3",
+		"c": "minecraft:emerald_block",
+		"d": "minecraft:emerald_block"
+	},
+	"pattern": [
+		"dcd",
+		"cbc",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:dank_4"
+	}
+}

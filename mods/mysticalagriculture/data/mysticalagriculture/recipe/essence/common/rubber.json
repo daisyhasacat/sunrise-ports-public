@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:rubber"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:rubber_essence"
+  },
+  "result_tag": "c:rubber",
+  "count": 8
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:titanium_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:titanium_essence"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "mysticalagriculture:titanium_crop",
+        "state": {
+          "age": "7"
+        }
+      }
+    }
+  ]
+}

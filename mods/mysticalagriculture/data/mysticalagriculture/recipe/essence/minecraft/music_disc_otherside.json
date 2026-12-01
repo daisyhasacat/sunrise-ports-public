@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "RC ",
+    "SD ",
+    "   "
+  ],
+  "key": {
+    "R": "mysticalagriculture:blank_record",
+    "C": "mysticalagriculture:stone_essence",
+    "S": "mysticalagriculture:enderman_essence",
+    "D": "#c:dyes/cyan"
+  },
+  "result": {
+    "id": "minecraft:music_disc_otherside"
+  }
+}

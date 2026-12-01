@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "bigreactors"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:cyanite_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:cyanite_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:cyanite_seeds"
+  ]
+}

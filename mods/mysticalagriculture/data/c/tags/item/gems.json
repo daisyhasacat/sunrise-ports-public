@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "#c:gems/prosperity",
+      "required": false
+    },
+    {
+      "id": "#c:gems/inferium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/prudentium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/tertium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/imperium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/supremium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/awakened_supremium",
+      "required": false
+    },
+    {
+      "id": "#c:gems/soulium",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+summary = "Portable high-capacity storage with pickup filters and dock access."
+description = """
+A native Sunrise port of Tfarcenim's Dank Storage 16. Carry large stacks, filter items on pickup, and dock a Dank to access its inventory from the world.
+
+The README describes differences in item use, inventory gestures, and Java save compatibility. Written with AI assistance.
+"""
+categories = ["storage"]
+[[screenshots]]
+path = "page/storage.png"
+caption = "Dank Storage tiers and a dock"

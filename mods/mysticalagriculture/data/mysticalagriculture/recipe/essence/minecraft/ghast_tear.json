@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "E E",
+    "EEE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:ghast_essence"
+  },
+  "result": {
+    "id": "minecraft:ghast_tear",
+    "count": 2
+  }
+}

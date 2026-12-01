@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:energized_steel_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:energized_steel_essence"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "mysticalagriculture:energized_steel_crop",
+        "state": {
+          "age": "7"
+        }
+      }
+    }
+  ]
+}

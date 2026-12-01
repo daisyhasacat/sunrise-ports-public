@@ -1,0 +1,33 @@
+{
+  "template": "minecraft:netherite_boots",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 660,
+    "minecraft:enchantable": 14,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:prudentium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.boots",
+        "amount": 4,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.boots",
+        "amount": 2.25,
+        "operation": "add_value",
+        "slot": "feet"
+      }
+    ],
+    "!minecraft:damage_resistant": {},
+    "minecraft:equippable": {
+      "slot": "feet",
+      "asset_id": "mysticalagriculture:prudentium",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    }
+  }
+}

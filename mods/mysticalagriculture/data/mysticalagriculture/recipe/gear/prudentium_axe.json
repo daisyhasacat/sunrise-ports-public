@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    " G ",
+    "ISI",
+    " G "
+  ],
+  "key": {
+    "G": "mysticalagriculture:prudentium_gemstone",
+    "I": "mysticalagriculture:prudentium_ingot",
+    "S": "mysticalagriculture:inferium_axe"
+  },
+  "result": {
+    "id": "mysticalagriculture:prudentium_axe"
+  },
+  "transfer": "nbt"
+}

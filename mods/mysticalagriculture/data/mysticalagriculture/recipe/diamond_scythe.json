@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IIS",
+    " S ",
+    "S  "
+  ],
+  "key": {
+    "I": "#c:gems/diamond",
+    "S": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "mysticalagriculture:diamond_scythe"
+  }
+}

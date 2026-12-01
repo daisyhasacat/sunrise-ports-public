@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "ENE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:end_essence",
+    "N": "mysticalagriculture:nature_essence"
+  },
+  "result": {
+    "id": "minecraft:chorus_fruit",
+    "count": 8
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "tag": "c:gems/diamond"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "tag": "minecraft:wool"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:no_fall_damage_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "#c:gems/diamond",
+    "mysticalagriculture:tertium_essence",
+    "#minecraft:wool",
+    "mysticalagriculture:tertium_essence",
+    "#c:gems/diamond",
+    "mysticalagriculture:tertium_essence",
+    "#minecraft:wool",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

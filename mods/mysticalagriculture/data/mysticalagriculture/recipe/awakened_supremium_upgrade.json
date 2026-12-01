@@ -1,0 +1,66 @@
+{
+  "type": "mysticalagriculture:awakening",
+  "input": {
+    "item": "mysticalagriculture:supremium_upgrade"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    }
+  ],
+  "essences": [
+    {
+      "id": "mysticalagriculture:air_essence",
+      "count": 20
+    },
+    {
+      "id": "mysticalagriculture:earth_essence",
+      "count": 20
+    },
+    {
+      "id": "mysticalagriculture:water_essence",
+      "count": 20
+    },
+    {
+      "id": "mysticalagriculture:fire_essence",
+      "count": 20
+    }
+  ],
+  "sized": [
+    {
+      "ingredient": "mysticalagriculture:air_essence",
+      "count": 20
+    },
+    {
+      "ingredient": "mysticalagriculture:earth_essence",
+      "count": 20
+    },
+    {
+      "ingredient": "mysticalagriculture:water_essence",
+      "count": 20
+    },
+    {
+      "ingredient": "mysticalagriculture:fire_essence",
+      "count": 20
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:awakened_supremium_upgrade"
+  },
+  "show": [
+    "mysticalagriculture:supremium_upgrade",
+    "mysticalagriculture:awakened_supremium_ingot",
+    "mysticalagriculture:awakened_supremium_ingot",
+    "mysticalagriculture:awakened_supremium_ingot",
+    "mysticalagriculture:awakened_supremium_ingot"
+  ]
+}

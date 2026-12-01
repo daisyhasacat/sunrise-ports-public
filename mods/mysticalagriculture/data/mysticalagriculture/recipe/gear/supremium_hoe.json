@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    " G ",
+    "ISI",
+    " G "
+  ],
+  "key": {
+    "G": "mysticalagriculture:supremium_gemstone",
+    "I": "mysticalagriculture:supremium_ingot",
+    "S": "mysticalagriculture:imperium_hoe"
+  },
+  "result": {
+    "id": "mysticalagriculture:supremium_hoe"
+  },
+  "transfer": "nbt"
+}

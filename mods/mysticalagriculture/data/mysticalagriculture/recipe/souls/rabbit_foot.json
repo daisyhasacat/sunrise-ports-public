@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:rabbit_foot"
+  },
+  "output": {
+    "type": "mysticalagriculture:rabbit",
+    "souls": 0.25
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:rabbit",
+        "Souls": 0.25
+      }
+    }
+  },
+  "show": [
+    "minecraft:rabbit_foot"
+  ]
+}

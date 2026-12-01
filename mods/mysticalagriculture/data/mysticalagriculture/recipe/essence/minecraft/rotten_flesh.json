@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:zombie_essence"
+  },
+  "result": {
+    "id": "minecraft:rotten_flesh",
+    "count": 12
+  }
+}

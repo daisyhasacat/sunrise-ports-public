@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "E  ",
+    " E ",
+    "  E"
+  ],
+  "key": {
+    "E": "mysticalagriculture:dye_essence"
+  },
+  "result": {
+    "id": "minecraft:pink_dye",
+    "count": 6
+  }
+}

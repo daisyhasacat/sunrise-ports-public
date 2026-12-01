@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    " G ",
+    "ISI",
+    " G "
+  ],
+  "key": {
+    "G": "mysticalagriculture:tertium_gemstone",
+    "I": "mysticalagriculture:tertium_ingot",
+    "S": "mysticalagriculture:prudentium_scythe"
+  },
+  "result": {
+    "id": "mysticalagriculture:tertium_scythe"
+  },
+  "transfer": "nbt"
+}

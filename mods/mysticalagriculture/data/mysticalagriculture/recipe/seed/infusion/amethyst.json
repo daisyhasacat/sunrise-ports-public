@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:amethyst_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "minecraft:amethyst_shard",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:amethyst_shard",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:amethyst_shard",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:amethyst_shard",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

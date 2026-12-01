@@ -1,0 +1,100 @@
+{
+  "values": [
+    {
+      "id": "#c:storage_blocks/awakened_supremium_essence",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/awakened_supremium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/awakened_supremium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/imperium_essence",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/imperium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/imperium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/inferium_essence",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/inferium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/inferium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/prosperity_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/prosperity_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/prosperity_shard",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/prudentium_essence",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/prudentium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/prudentium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/soulium_dust",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/soulium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/soulium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/supremium_essence",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/supremium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/supremium_ingot",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/tertium_essence",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/tertium_gemstone",
+      "required": false
+    },
+    {
+      "id": "#c:storage_blocks/tertium_ingot",
+      "required": false
+    }
+  ]
+}

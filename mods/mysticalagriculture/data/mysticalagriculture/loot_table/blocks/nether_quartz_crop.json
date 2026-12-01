@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:nether_quartz_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:nether_quartz_essence"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "mysticalagriculture:nether_quartz_crop",
+        "state": {
+          "age": "7"
+        }
+      }
+    }
+  ]
+}

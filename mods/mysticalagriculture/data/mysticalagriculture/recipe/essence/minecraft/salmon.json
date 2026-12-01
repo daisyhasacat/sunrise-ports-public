@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "   ",
+    "EEE",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:fish_essence"
+  },
+  "result": {
+    "id": "minecraft:salmon",
+    "count": 6
+  }
+}

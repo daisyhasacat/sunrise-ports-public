@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:haste_i_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:redstone",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:redstone",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:redstone",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:redstone",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

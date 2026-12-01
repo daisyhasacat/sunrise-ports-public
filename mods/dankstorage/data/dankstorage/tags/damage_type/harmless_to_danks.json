@@ -1,0 +1,10 @@
+{
+	"values": [
+		"#minecraft:is_fire",
+		"#minecraft:is_explosion",
+		"#minecraft:is_lightning",
+		"#minecraft:is_projectile",
+		"minecraft:cactus",
+		"minecraft:falling_anvil"
+	]
+}

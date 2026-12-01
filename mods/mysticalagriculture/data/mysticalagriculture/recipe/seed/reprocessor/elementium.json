@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "botania"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:elementium_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:elementium_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:elementium_seeds"
+  ]
+}

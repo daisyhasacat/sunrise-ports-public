@@ -1,0 +1,65 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "thermal"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:soulium_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:blizz",
+      "souls": 6.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:blizz",
+      "souls": 6.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:blizz",
+      "souls": 6.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:blizz",
+      "souls": 6.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:blizz_seeds"
+  },
+  "show": [
+    "mysticalagriculture:soulium_seed_base",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

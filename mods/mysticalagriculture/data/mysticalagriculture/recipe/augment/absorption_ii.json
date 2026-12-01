@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:absorption_i_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:absorption_ii_augment"
+  },
+  "show": [
+    "mysticalagriculture:absorption_i_augment",
+    "minecraft:golden_apple",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:golden_apple",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:golden_apple",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:golden_apple",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

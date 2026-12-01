@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/strength_ii_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3368376
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -602
+      }
+    ]
+  }
+}

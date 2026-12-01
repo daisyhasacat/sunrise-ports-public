@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:ice"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    24,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:ice",
+      "count": 24
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "minecraft:frost_walker",
+  "name": "enchantment.minecraft.frost_walker",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:frost_walker": 1
+      }
+    }
+  }
+}

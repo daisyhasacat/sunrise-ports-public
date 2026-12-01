@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:hepatizon_seeds"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:hepatizon_essence"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "mysticalagriculture:hepatizon_crop",
+        "state": {
+          "age": "7"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "   ",
+    "EEE",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:chicken_essence"
+  },
+  "result": {
+    "id": "minecraft:feather",
+    "count": 8
+  }
+}

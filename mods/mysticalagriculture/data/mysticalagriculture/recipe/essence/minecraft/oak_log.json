@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:wood_essence"
+  },
+  "result": {
+    "id": "minecraft:oak_log",
+    "count": 16
+  }
+}

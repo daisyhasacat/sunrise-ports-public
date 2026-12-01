@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:absorption_ii_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:absorption_iii_augment"
+  },
+  "show": [
+    "mysticalagriculture:absorption_ii_augment",
+    "minecraft:golden_apple",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:golden_apple",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:golden_apple",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:golden_apple",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

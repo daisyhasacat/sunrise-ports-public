@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "GEF",
+    "ESE",
+    "FEG"
+  ],
+  "key": {
+    "E": "mysticalagriculture:diamond_essence",
+    "F": "mysticalagriculture:prismarine_essence",
+    "G": "mysticalagriculture:squid_essence",
+    "S": "minecraft:nautilus_shell"
+  },
+  "result": {
+    "id": "minecraft:heart_of_the_sea"
+  }
+}

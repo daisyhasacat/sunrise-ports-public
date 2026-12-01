@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "SBS",
+    " S "
+  ],
+  "key": {
+    "S": "mysticalagriculture:soul_dust",
+    "B": "minecraft:bone_block"
+  },
+  "result": {
+    "id": "mysticalagriculture:blank_skull",
+    "count": 4
+  }
+}

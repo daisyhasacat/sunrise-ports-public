@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:tilling_aoe_ii_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:tilling_aoe_iii_augment"
+  },
+  "show": [
+    "mysticalagriculture:tilling_aoe_ii_augment",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

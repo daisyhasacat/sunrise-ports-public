@@ -1,0 +1,64 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "chisel"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "chisel:basalt"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "chisel:basalt"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "chisel:basalt"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "chisel:basalt"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "chisel:basalt"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:basalt_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#chisel:basalt",
+    "mysticalagriculture:prudentium_essence",
+    "#chisel:basalt",
+    "mysticalagriculture:prudentium_essence",
+    "#chisel:basalt",
+    "mysticalagriculture:prudentium_essence",
+    "#chisel:basalt",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:iron_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:iron_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:iron_seeds"
+  ]
+}

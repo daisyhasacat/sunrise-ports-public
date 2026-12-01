@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:prismarine_shard"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    12,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:prismarine_shard",
+      "count": 12
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "minecraft:depth_strider",
+  "name": "enchantment.minecraft.depth_strider",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:depth_strider": 1
+      }
+    }
+  }
+}

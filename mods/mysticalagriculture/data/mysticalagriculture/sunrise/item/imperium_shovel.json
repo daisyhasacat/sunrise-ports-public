@@ -1,0 +1,40 @@
+{
+  "template": "minecraft:netherite_shovel",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 6000,
+    "minecraft:enchantable": 18,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:imperium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "minecraft:base_attack_damage",
+        "amount": 14.5,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "minecraft:base_attack_speed",
+        "amount": -3.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:tool": {
+      "rules": [
+        {
+          "blocks": "#minecraft:incorrect_for_netherite_tool",
+          "correct_for_drops": false
+        },
+        {
+          "blocks": "#minecraft:mineable/shovel",
+          "speed": 19.0,
+          "correct_for_drops": true
+        }
+      ]
+    }
+  }
+}

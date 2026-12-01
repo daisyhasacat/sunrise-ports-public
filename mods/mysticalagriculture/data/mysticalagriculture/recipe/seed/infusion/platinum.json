@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:ingots/platinum"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "c:ingots/platinum"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "tag": "c:ingots/platinum"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "tag": "c:ingots/platinum"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "tag": "c:ingots/platinum"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:platinum_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#c:ingots/platinum",
+    "mysticalagriculture:supremium_essence",
+    "#c:ingots/platinum",
+    "mysticalagriculture:supremium_essence",
+    "#c:ingots/platinum",
+    "mysticalagriculture:supremium_essence",
+    "#c:ingots/platinum",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

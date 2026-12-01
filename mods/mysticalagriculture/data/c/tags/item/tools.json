@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#c:tools/sickles",
+      "required": false
+    },
+    {
+      "id": "#c:tools/scythes",
+      "required": false
+    }
+  ]
+}

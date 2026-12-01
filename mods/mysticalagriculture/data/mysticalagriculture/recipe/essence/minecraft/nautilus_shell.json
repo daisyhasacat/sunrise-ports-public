@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "FEF",
+    "EFE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:prismarine_essence",
+    "F": "mysticalagriculture:fish_essence"
+  },
+  "result": {
+    "id": "minecraft:nautilus_shell"
+  }
+}

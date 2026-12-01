@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:attack_aoe_i_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:attack_aoe_ii_augment"
+  },
+  "show": [
+    "mysticalagriculture:attack_aoe_i_augment",
+    "minecraft:iron_sword",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:iron_sword",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:iron_sword",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:iron_sword",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

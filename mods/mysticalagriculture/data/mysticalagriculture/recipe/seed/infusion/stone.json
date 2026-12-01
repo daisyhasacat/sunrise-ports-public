@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:stone"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:stone_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "minecraft:stone",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:stone",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:stone",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:stone",
+    "mysticalagriculture:inferium_essence"
+  ]
+}

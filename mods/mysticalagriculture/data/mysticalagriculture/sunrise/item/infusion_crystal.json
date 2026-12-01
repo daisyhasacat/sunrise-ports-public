@@ -1,0 +1,12 @@
+{
+  "template": "minecraft:iron_pickaxe",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 999,
+    "!minecraft:tool": {},
+    "!minecraft:attribute_modifiers": {},
+    "!minecraft:enchantable": {},
+    "!minecraft:repairable": {},
+    "!minecraft:weapon": {}
+  }
+}

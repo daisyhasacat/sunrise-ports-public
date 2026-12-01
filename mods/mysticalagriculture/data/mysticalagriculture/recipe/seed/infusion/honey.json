@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:honey_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "mysticalagriculture:honey_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "mysticalagriculture:honey_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "mysticalagriculture:honey_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:honey_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "mysticalagriculture:honey_agglomeratio",
+    "mysticalagriculture:prudentium_essence",
+    "mysticalagriculture:honey_agglomeratio",
+    "mysticalagriculture:prudentium_essence",
+    "mysticalagriculture:honey_agglomeratio",
+    "mysticalagriculture:prudentium_essence",
+    "mysticalagriculture:honey_agglomeratio",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:soul_soil"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    16,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:soul_soil",
+      "count": 16
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "minecraft:soul_speed",
+  "name": "enchantment.minecraft.soul_speed",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:soul_speed": 1
+      }
+    }
+  }
+}

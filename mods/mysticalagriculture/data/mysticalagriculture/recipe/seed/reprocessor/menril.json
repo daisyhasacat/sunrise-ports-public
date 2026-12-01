@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "integrateddynamics"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:menril_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:menril_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:menril_seeds"
+  ]
+}

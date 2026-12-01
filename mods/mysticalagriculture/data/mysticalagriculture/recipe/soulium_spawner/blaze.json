@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:blaze_essence"
+  },
+  "count": 24,
+  "entities": [
+    {
+      "entity": "minecraft:blaze",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:blaze_essence",
+    "count": 24
+  },
+  "eggs": [
+    {
+      "id": "minecraft:blaze_spawn_egg"
+    }
+  ]
+}

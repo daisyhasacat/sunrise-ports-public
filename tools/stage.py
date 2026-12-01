@@ -64,14 +64,16 @@ for mod, p in conf.items():
     if not (dest / "Cargo.lock").is_file():
         wrong.append("no Cargo.lock")
     # The licence goes in the folder and, as only assets are packed, in the package.
-    for lic in p["licenses"]:
+    for index, lic in enumerate(p["licenses"]):
         if not (src / lic).is_file():
             wrong.append(f"no {lic}")
             continue
-        shutil.copy2(src / lic, dest / "LICENSE")
+        name = "LICENSE" if index == 0 else Path(lic).name
+        shutil.copy2(src / lic, dest / name)
         packed = dest / "assets" / mod / "licenses"
         packed.mkdir(parents=True, exist_ok=True)
-        (packed / f"{mod}-license.txt").write_text((src / lic).read_text())
+        packed_name = f"{mod}-license.txt" if index == 0 else name.lower()
+        shutil.copy2(src / lic, packed / packed_name)
     page = ROOT / "pages" / mod
     if (page / "page.toml").is_file():
         shutil.copy2(page / "page.toml", dest / "page.toml")

@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/speed_ii_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -14414067
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -5412507
+      }
+    ]
+  }
+}

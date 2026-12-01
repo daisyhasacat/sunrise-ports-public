@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:coal"
+  },
+  "output": {
+    "type": "mysticalagriculture:wither_skeleton",
+    "souls": 0.1
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:wither_skeleton",
+        "Souls": 0.1
+      }
+    }
+  },
+  "show": [
+    "minecraft:coal"
+  ]
+}

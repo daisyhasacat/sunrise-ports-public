@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:slime_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:slime_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:slime_seeds"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "ENE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:nether_essence",
+    "N": "mysticalagriculture:nature_essence"
+  },
+  "result": {
+    "id": "minecraft:nether_wart",
+    "count": 8
+  }
+}

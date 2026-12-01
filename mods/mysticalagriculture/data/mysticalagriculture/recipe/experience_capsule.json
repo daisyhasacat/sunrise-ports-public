@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "G G",
+    " S "
+  ],
+  "key": {
+    "S": "mysticalagriculture:soulium_ingot",
+    "G": "mysticalagriculture:soul_glass"
+  },
+  "result": {
+    "id": "mysticalagriculture:experience_capsule"
+  }
+}

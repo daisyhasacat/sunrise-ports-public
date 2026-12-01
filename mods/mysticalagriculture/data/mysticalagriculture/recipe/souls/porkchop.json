@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:porkchop"
+  },
+  "output": {
+    "type": "mysticalagriculture:pig",
+    "souls": 0.5
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:pig",
+        "Souls": 0.5
+      }
+    }
+  },
+  "show": [
+    "minecraft:porkchop"
+  ]
+}

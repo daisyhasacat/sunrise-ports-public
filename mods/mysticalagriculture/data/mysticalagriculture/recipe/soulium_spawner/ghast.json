@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:ghast_essence"
+  },
+  "count": 24,
+  "entities": [
+    {
+      "entity": "minecraft:ghast",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:ghast_essence",
+    "count": 24
+  },
+  "eggs": [
+    {
+      "id": "minecraft:ghast_spawn_egg"
+    }
+  ]
+}

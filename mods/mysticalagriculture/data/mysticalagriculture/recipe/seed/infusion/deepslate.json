@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:deepslate"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:deepslate"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:deepslate"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:deepslate_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "minecraft:deepslate",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:deepslate",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:deepslate",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:deepslate",
+    "mysticalagriculture:inferium_essence"
+  ]
+}

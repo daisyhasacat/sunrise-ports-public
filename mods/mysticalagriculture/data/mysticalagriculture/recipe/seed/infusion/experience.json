@@ -1,0 +1,50 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:experience_capsule",
+      "experience": 1200
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:experience_capsule",
+      "experience": 1200
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:experience_capsule",
+      "experience": 1200
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:experience_capsule",
+      "experience": 1200
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:experience_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "mysticalagriculture:experience_capsule",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:experience_capsule",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:experience_capsule",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:experience_capsule",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

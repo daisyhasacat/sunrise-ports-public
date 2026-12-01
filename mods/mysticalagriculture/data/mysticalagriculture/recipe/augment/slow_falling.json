@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:phantom_membrane"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:slow_falling_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:phantom_membrane",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:phantom_membrane",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:phantom_membrane",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:phantom_membrane",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

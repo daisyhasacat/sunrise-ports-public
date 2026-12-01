@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "powah"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "powah:uraninite"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "powah:uraninite"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "powah:uraninite"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "powah:uraninite"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:uraninite_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "powah:uraninite",
+    "mysticalagriculture:supremium_essence",
+    "powah:uraninite",
+    "mysticalagriculture:supremium_essence",
+    "powah:uraninite",
+    "mysticalagriculture:supremium_essence",
+    "powah:uraninite",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

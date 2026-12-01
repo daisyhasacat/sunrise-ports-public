@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ESE",
+    "SDS",
+    "ESE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:prudentium_essence",
+    "S": "#c:stones",
+    "D": "mysticalagriculture:prudentium_gemstone"
+  },
+  "result": {
+    "id": "mysticalagriculture:prudentium_growth_accelerator",
+    "count": 3
+  }
+}

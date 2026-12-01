@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mysticalagriculture:awakened_supremium_gemstone_block"
+  ],
+  "result": {
+    "id": "mysticalagriculture:awakened_supremium_gemstone",
+    "count": 9
+  }
+}

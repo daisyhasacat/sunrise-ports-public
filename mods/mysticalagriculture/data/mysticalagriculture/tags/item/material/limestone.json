@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "#chisel:limestone",
+      "required": false
+    },
+    {
+      "id": "create:limestone",
+      "required": false
+    }
+  ]
+}

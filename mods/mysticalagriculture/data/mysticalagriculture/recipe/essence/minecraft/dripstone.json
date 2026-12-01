@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EAE",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:stone_essence",
+    "A": "mysticalagriculture:water_essence"
+  },
+  "result": {
+    "id": "minecraft:dripstone_block",
+    "count": 12
+  }
+}

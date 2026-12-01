@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "mysticalagriculture:soulium_ingot"
+  },
+  "result": {
+    "id": "mysticalagriculture:soulium_ingot_block"
+  }
+}

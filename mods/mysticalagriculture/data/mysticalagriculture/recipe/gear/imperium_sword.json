@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    " G ",
+    "ISI",
+    " G "
+  ],
+  "key": {
+    "G": "mysticalagriculture:imperium_gemstone",
+    "I": "mysticalagriculture:imperium_ingot",
+    "S": "mysticalagriculture:tertium_sword"
+  },
+  "result": {
+    "id": "mysticalagriculture:imperium_sword"
+  },
+  "transfer": "nbt"
+}

@@ -1,0 +1,67 @@
+{
+  "type": "mysticalagriculture:awakening",
+  "input": {
+    "item": "mysticalagriculture:supremium_leggings"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:awakened_supremium_gemstone"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_gemstone"
+    },
+    {
+      "item": "mysticalagriculture:awakened_supremium_ingot"
+    }
+  ],
+  "essences": [
+    {
+      "id": "mysticalagriculture:air_essence",
+      "count": 40
+    },
+    {
+      "id": "mysticalagriculture:earth_essence",
+      "count": 40
+    },
+    {
+      "id": "mysticalagriculture:water_essence",
+      "count": 40
+    },
+    {
+      "id": "mysticalagriculture:fire_essence",
+      "count": 40
+    }
+  ],
+  "sized": [
+    {
+      "ingredient": "mysticalagriculture:air_essence",
+      "count": 40
+    },
+    {
+      "ingredient": "mysticalagriculture:earth_essence",
+      "count": 40
+    },
+    {
+      "ingredient": "mysticalagriculture:water_essence",
+      "count": 40
+    },
+    {
+      "ingredient": "mysticalagriculture:fire_essence",
+      "count": 40
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:awakened_supremium_leggings"
+  },
+  "transfer_nbt": true,
+  "show": [
+    "mysticalagriculture:supremium_leggings",
+    "mysticalagriculture:awakened_supremium_gemstone",
+    "mysticalagriculture:awakened_supremium_ingot",
+    "mysticalagriculture:awakened_supremium_gemstone",
+    "mysticalagriculture:awakened_supremium_ingot"
+  ]
+}

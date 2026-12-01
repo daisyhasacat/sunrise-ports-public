@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "EBE",
+    "EEE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:enderman_essence",
+    "B": "mysticalagriculture:blaze_essence"
+  },
+  "result": {
+    "id": "minecraft:ender_eye",
+    "count": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EGE",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:wither_skeleton_essence",
+    "G": "mysticalagriculture:soul_glass"
+  },
+  "result": {
+    "id": "mysticalagriculture:witherproof_glass"
+  }
+}

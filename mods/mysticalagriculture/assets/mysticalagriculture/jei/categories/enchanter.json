@@ -1,0 +1,63 @@
+{
+  "id": "mysticalagriculture:enchanter",
+  "title": "jei.category.mysticalagriculture.enchanter",
+  "icon": "mysticalagriculture:enchanter",
+  "catalysts": [
+    "mysticalagriculture:enchanter"
+  ],
+  "recipe_type": "mysticalagriculture:enchanter",
+  "size": [
+    144,
+    36
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "mysticalagriculture:gui/jei_enchanter",
+    "uv": [
+      0,
+      0,
+      144,
+      36
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 5,
+      "role": "input",
+      "path": "sized[0]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 23,
+      "y": 5,
+      "role": "input",
+      "path": "sized[1]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 123,
+      "y": 5,
+      "role": "output",
+      "path": "book",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": [
+    {
+      "x": 1,
+      "y": 27,
+      "text": "%s",
+      "args": [
+        "name"
+      ],
+      "tr_args": [
+        0
+      ],
+      "color": 4282400832
+    }
+  ]
+}

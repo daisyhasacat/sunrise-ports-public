@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:emerald_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:emerald_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:emerald_seeds"
+  ]
+}

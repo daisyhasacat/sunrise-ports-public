@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:beef"
+  },
+  "output": {
+    "type": "mysticalagriculture:cow",
+    "souls": 0.5
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:cow",
+        "Souls": 0.5
+      }
+    }
+  },
+  "show": [
+    "minecraft:beef"
+  ]
+}

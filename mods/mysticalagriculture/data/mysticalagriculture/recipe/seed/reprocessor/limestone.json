@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "chisel"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "create"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:limestone_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:limestone_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:limestone_seeds"
+  ]
+}

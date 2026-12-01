@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "powah"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "powah:steel_energized"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "powah:steel_energized"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "powah:steel_energized"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "powah:steel_energized"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:energized_steel_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "powah:steel_energized",
+    "mysticalagriculture:imperium_essence",
+    "powah:steel_energized",
+    "mysticalagriculture:imperium_essence",
+    "powah:steel_energized",
+    "mysticalagriculture:imperium_essence",
+    "powah:steel_energized",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:soulium_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:wither_skeleton",
+      "souls": 8.0
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:wither_skeleton",
+      "souls": 8.0
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:wither_skeleton",
+      "souls": 8.0
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:wither_skeleton",
+      "souls": 8.0
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:wither_skeleton_seeds"
+  },
+  "show": [
+    "mysticalagriculture:soulium_seed_base",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:supremium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:supremium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:supremium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

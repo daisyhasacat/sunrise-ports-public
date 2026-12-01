@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "mysticalagriculture:tertium"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "mysticalagriculture:tertium"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "mysticalagriculture:tertium"
+      }
+    ]
+  }
+}

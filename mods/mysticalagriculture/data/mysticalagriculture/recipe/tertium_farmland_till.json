@@ -1,0 +1,11 @@
+{
+  "type": "mysticalagriculture:farmland_till",
+  "ingredients": [
+    "#minecraft:hoes",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:dirt"
+  ],
+  "result": {
+    "id": "mysticalagriculture:tertium_farmland"
+  }
+}

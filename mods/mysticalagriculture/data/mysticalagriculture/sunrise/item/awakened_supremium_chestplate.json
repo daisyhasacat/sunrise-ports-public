@@ -1,0 +1,40 @@
+{
+  "template": "minecraft:netherite_chestplate",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 5120,
+    "minecraft:enchantable": 22,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:awakened_supremium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.chestplate",
+        "amount": 12,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.chestplate",
+        "amount": 3.5,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:knockback_resistance",
+        "id": "minecraft:armor.chestplate",
+        "amount": 0.1,
+        "operation": "add_value",
+        "slot": "chest"
+      }
+    ],
+    "!minecraft:damage_resistant": {},
+    "minecraft:equippable": {
+      "slot": "chest",
+      "asset_id": "mysticalagriculture:awakened_supremium",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    }
+  }
+}

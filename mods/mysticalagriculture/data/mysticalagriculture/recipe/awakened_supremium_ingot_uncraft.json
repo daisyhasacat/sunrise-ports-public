@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mysticalagriculture:awakened_supremium_ingot"
+  ],
+  "result": {
+    "id": "mysticalagriculture:awakened_supremium_nugget",
+    "count": 9
+  }
+}

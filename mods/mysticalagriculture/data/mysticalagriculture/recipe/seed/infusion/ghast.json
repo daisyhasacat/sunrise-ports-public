@@ -1,0 +1,54 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:soulium_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:ghast",
+      "souls": 4.0
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:ghast",
+      "souls": 4.0
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:ghast",
+      "souls": 4.0
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:ghast",
+      "souls": 4.0
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:ghast_seeds"
+  },
+  "show": [
+    "mysticalagriculture:soulium_seed_base",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+	"type": "dankstorage:upgrade",
+	"category": "equipment",
+	"key": {
+		"b": "dankstorage:dank_4",
+		"c": "minecraft:diamond_block",
+		"d": "minecraft:diamond_block"
+	},
+	"pattern": [
+		"dcd",
+		"cbc",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:dank_5"
+	}
+}

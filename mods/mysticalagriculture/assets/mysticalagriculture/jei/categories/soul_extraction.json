@@ -1,0 +1,42 @@
+{
+  "id": "mysticalagriculture:soul_extraction",
+  "title": "jei.category.mysticalagriculture.soul_extractor",
+  "icon": "mysticalagriculture:soul_extractor",
+  "catalysts": [
+    "mysticalagriculture:soul_extractor"
+  ],
+  "recipe_type": "mysticalagriculture:soul_extraction",
+  "size": [
+    82,
+    26
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "mysticalagriculture:gui/jei_reprocessor",
+    "uv": [
+      0,
+      0,
+      82,
+      26
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 5,
+      "role": "input",
+      "path": "show[0]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 61,
+      "y": 5,
+      "role": "output",
+      "path": "jar",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": []
+}

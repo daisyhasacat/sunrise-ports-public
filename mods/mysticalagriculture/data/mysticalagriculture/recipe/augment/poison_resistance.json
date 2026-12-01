@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:poison_resistance_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:milk_bucket",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:milk_bucket",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:milk_bucket",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:milk_bucket",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "name": "mysticalagriculture:soulstone",
+              "type": "minecraft:item",
+              "condition": "minecraft:tool/can_silk_touch"
+            },
+            {
+              "name": "mysticalagriculture:soulstone_cobble",
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:survives_explosion"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

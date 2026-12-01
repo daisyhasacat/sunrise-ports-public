@@ -1,0 +1,33 @@
+{
+  "template": "minecraft:netherite_leggings",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 1200,
+    "minecraft:enchantable": 16,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:tertium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.leggings",
+        "amount": 8,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.leggings",
+        "amount": 2.5,
+        "operation": "add_value",
+        "slot": "legs"
+      }
+    ],
+    "!minecraft:damage_resistant": {},
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "mysticalagriculture:tertium",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    }
+  }
+}

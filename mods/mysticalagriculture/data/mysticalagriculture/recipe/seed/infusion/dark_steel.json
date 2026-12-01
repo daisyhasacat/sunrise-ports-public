@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "enderio"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "enderio:dark_steel_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:dark_steel_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "enderio:dark_steel_ingot",
+    "mysticalagriculture:imperium_essence",
+    "enderio:dark_steel_ingot",
+    "mysticalagriculture:imperium_essence",
+    "enderio:dark_steel_ingot",
+    "mysticalagriculture:imperium_essence",
+    "enderio:dark_steel_ingot",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

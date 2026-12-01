@@ -1,0 +1,10 @@
+summary = "Grow resource crops and craft essence equipment on Sunrise."
+description = """
+A native Sunrise port of Mystical Agriculture 7.0.24 by BlakeBr0. Grow resources, upgrade essence farmland, and craft tools and armor. Use infusion and awakening altars, growth accelerators, and essence-processing machines.
+
+See PARITY.md for verified behavior and differences from the Java release. Written with AI assistance.
+"""
+categories = ["technology"]
+[[screenshots]]
+path = "page/infusion.png"
+caption = "The infusion altar and its pedestals"

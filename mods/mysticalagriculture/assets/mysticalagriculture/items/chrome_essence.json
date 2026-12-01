@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/chrome_essence",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3294787
+      }
+    ]
+  }
+}

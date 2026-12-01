@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:brass_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:brass_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:brass_seeds"
+  ]
+}

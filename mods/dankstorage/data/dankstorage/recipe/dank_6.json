@@ -1,0 +1,17 @@
+{
+	"type": "dankstorage:upgrade",
+	"category": "equipment",
+	"key": {
+		"b": "dankstorage:dank_5",
+		"c": "minecraft:crying_obsidian",
+		"d": "minecraft:amethyst_block"
+	},
+	"pattern": [
+		"dcd",
+		"cbc",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:dank_6"
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"template": "minecraft:brick",
+	"max_stack_size": 1,
+	"components": {
+		"minecraft:item_name": {
+			"translate": "item.dankstorage.dank_6",
+			"color": "dark_purple"
+		},
+		"minecraft:damage_resistant": {
+			"types": "#dankstorage:harmless_to_danks"
+		}
+	}
+}

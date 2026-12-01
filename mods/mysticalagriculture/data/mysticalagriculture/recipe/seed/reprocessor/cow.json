@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:cow_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:cow_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:cow_seeds"
+  ]
+}

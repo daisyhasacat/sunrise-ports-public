@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "enderio"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "enderio:soularium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "enderio:soularium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "enderio:soularium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "enderio:soularium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:soularium_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "enderio:soularium_ingot",
+    "mysticalagriculture:imperium_essence",
+    "enderio:soularium_ingot",
+    "mysticalagriculture:imperium_essence",
+    "enderio:soularium_ingot",
+    "mysticalagriculture:imperium_essence",
+    "enderio:soularium_ingot",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

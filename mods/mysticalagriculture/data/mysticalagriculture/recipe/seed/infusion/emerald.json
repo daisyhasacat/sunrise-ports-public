@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:gems/emerald"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "tag": "c:gems/emerald"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:emerald_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#c:gems/emerald",
+    "mysticalagriculture:supremium_essence",
+    "#c:gems/emerald",
+    "mysticalagriculture:supremium_essence",
+    "#c:gems/emerald",
+    "mysticalagriculture:supremium_essence",
+    "#c:gems/emerald",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

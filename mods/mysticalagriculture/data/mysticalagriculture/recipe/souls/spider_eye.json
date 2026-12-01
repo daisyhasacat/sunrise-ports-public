@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:spider_eye"
+  },
+  "output": {
+    "type": "mysticalagriculture:spider",
+    "souls": 1
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:spider",
+        "Souls": 1
+      }
+    }
+  },
+  "show": [
+    "minecraft:spider_eye"
+  ]
+}

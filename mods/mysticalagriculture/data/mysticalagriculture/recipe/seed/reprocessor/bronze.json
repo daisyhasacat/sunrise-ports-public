@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:bronze_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:bronze_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:bronze_seeds"
+  ]
+}

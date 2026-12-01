@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "   ",
+    "EFE",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:wood_essence",
+    "F": "mysticalagriculture:nature_essence"
+  },
+  "result": {
+    "id": "minecraft:spruce_sapling",
+    "count": 8
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "mekanism"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:osmium_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:osmium_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:osmium_seeds"
+  ]
+}

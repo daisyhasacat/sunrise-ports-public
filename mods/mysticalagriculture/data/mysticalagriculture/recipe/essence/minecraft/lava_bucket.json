@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EBE",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:fire_essence",
+    "B": "minecraft:bucket"
+  },
+  "result": {
+    "id": "minecraft:lava_bucket"
+  }
+}

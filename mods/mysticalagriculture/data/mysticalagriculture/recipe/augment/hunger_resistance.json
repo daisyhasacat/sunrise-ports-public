@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:pumpkin_pie"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:mushroom_stew"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:pumpkin_pie"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:mushroom_stew"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:hunger_resistance_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:pumpkin_pie",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:mushroom_stew",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:pumpkin_pie",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:mushroom_stew",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

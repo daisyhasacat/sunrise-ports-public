@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"b": "#c:barrels/wooden",
+		"c": "#minecraft:coals"
+	},
+	"pattern": [
+		"ccc",
+		"cbc",
+		"ccc"
+	],
+	"result": {
+		"id": "dankstorage:dank_1"
+	}
+}

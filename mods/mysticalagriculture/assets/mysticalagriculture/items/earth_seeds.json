@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/earth_seeds",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11216307
+      }
+    ]
+  }
+}

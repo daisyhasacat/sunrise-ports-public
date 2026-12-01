@@ -1,0 +1,29 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:zombie_essence"
+  },
+  "count": 16,
+  "entities": [
+    {
+      "entity": "minecraft:zombie",
+      "weight": 19
+    },
+    {
+      "entity": "minecraft:zombie_villager",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:zombie_essence",
+    "count": 16
+  },
+  "eggs": [
+    {
+      "id": "minecraft:zombie_spawn_egg"
+    },
+    {
+      "id": "minecraft:zombie_villager_spawn_egg"
+    }
+  ]
+}

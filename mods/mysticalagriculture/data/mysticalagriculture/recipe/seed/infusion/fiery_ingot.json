@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "twilightforest"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "twilightforest:fiery_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:fiery_ingot_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "twilightforest:fiery_ingot",
+    "mysticalagriculture:imperium_essence",
+    "twilightforest:fiery_ingot",
+    "mysticalagriculture:imperium_essence",
+    "twilightforest:fiery_ingot",
+    "mysticalagriculture:imperium_essence",
+    "twilightforest:fiery_ingot",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "minecraft:pufferfish"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:water_breathing_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:pufferfish",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:pufferfish",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:pufferfish",
+    "mysticalagriculture:prudentium_essence",
+    "minecraft:pufferfish",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

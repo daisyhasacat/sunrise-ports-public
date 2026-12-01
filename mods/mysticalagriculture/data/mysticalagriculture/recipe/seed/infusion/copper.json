@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:copper_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "minecraft:copper_ingot",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:copper_ingot",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:copper_ingot",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:copper_ingot",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:slime_essence"
+  },
+  "result": {
+    "id": "minecraft:slime_ball",
+    "count": 8
+  }
+}

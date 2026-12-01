@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "twilightforest"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "twilightforest:knightmetal_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:knightmetal_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "twilightforest:knightmetal_ingot",
+    "mysticalagriculture:imperium_essence",
+    "twilightforest:knightmetal_ingot",
+    "mysticalagriculture:imperium_essence",
+    "twilightforest:knightmetal_ingot",
+    "mysticalagriculture:imperium_essence",
+    "twilightforest:knightmetal_ingot",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

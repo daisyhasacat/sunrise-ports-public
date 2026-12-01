@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:pig_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:pig_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:pig_seeds"
+  ]
+}

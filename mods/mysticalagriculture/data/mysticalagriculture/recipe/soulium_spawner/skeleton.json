@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:skeleton_essence"
+  },
+  "count": 16,
+  "entities": [
+    {
+      "entity": "minecraft:skeleton",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:skeleton_essence",
+    "count": 16
+  },
+  "eggs": [
+    {
+      "id": "minecraft:skeleton_spawn_egg"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "E  ",
+    "N  ",
+    "E  "
+  ],
+  "key": {
+    "E": "mysticalagriculture:wood_essence",
+    "N": "mysticalagriculture:nether_essence"
+  },
+  "result": {
+    "id": "minecraft:crimson_stem",
+    "count": 12
+  }
+}

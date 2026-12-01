@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:wither_skeleton_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:wither_skeleton_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:wither_skeleton_seeds"
+  ]
+}

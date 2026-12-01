@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    " G ",
+    "ISI",
+    " G "
+  ],
+  "key": {
+    "G": "mysticalagriculture:inferium_gemstone",
+    "I": "mysticalagriculture:inferium_ingot",
+    "S": "#mysticalagriculture:diamond_scythes"
+  },
+  "result": {
+    "id": "mysticalagriculture:inferium_scythe"
+  },
+  "transfer": "nbt"
+}

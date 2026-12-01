@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "tconstruct"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:amethyst_bronze_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:amethyst_bronze_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:amethyst_bronze_seeds"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:iridium_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:iridium_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:iridium_seeds"
+  ]
+}

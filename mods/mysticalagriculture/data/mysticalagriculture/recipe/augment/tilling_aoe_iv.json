@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:tilling_aoe_iii_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_hoe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:tilling_aoe_iv_augment"
+  },
+  "show": [
+    "mysticalagriculture:tilling_aoe_iii_augment",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_hoe",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

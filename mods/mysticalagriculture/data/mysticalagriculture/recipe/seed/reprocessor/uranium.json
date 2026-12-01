@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:uranium_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:uranium_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:uranium_seeds"
+  ]
+}

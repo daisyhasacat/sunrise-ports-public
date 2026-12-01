@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#G#",
+    " # "
+  ],
+  "key": {
+    "#": "mysticalagriculture:prosperity_shard",
+    "G": "#c:gems/diamond"
+  },
+  "result": {
+    "id": "mysticalagriculture:prosperity_gemstone"
+  }
+}

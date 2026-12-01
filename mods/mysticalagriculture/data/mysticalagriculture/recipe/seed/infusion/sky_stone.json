@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "ae2"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ae2"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "ae2:sky_stone_block"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "ae2:sky_stone_block"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "ae2:sky_stone_block"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "ae2:sky_stone_block"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:sky_stone_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "ae2:sky_stone_block",
+    "mysticalagriculture:tertium_essence",
+    "ae2:sky_stone_block",
+    "mysticalagriculture:tertium_essence",
+    "ae2:sky_stone_block",
+    "mysticalagriculture:tertium_essence",
+    "ae2:sky_stone_block",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

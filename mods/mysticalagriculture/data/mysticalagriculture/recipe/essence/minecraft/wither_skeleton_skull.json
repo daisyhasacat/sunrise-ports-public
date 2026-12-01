@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "ESE",
+    "EEE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:wither_skeleton_essence",
+    "S": "mysticalagriculture:blank_skull"
+  },
+  "result": {
+    "id": "minecraft:wither_skeleton_skull"
+  }
+}

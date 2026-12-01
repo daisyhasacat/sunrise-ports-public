@@ -9,18 +9,16 @@ ready = true
 [mysticalagriculture]
 source = "mystical-agriculture-sunrise"
 license = "MIT"
-licenses = ["LICENSE"]
+licenses = ["LICENSE", "licenses/CUCUMBER-LICENSE.txt"]
 upstream = "https://github.com/BlakeBr0/MysticalAgriculture"
-ready = false
-why = "needs a page screenshot, and Cucumber's MIT notice beside Mystical Agriculture's"
+ready = true
 
 [dankstorage]
 source = "dankstorage-sunrise"
 license = "CC0-1.0"
 licenses = ["licenses/DANK-STORAGE-LICENSE.txt"]
 upstream = "https://github.com/Tfarcenim/Dank-Storage"
-ready = false
-why = "needs a page screenshot and a Cargo.lock"
+ready = true
 
 [bmorph]
 source = "budschie-morph-sunrise"

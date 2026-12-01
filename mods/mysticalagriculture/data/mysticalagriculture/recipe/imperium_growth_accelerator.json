@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ESE",
+    "SDS",
+    "ESE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:imperium_essence",
+    "S": "#c:stones",
+    "D": "mysticalagriculture:imperium_gemstone"
+  },
+  "result": {
+    "id": "mysticalagriculture:imperium_growth_accelerator",
+    "count": 3
+  }
+}

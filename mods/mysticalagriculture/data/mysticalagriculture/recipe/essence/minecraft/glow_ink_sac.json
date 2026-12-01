@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    " E ",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:squid_essence"
+  },
+  "result": {
+    "id": "minecraft:glow_ink_sac",
+    "count": 4
+  }
+}

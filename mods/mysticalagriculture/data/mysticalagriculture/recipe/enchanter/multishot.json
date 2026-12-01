@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:bow"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    3,
+    128
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:bow",
+      "count": 3
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 99
+    }
+  ],
+  "enchantment": "minecraft:multishot",
+  "name": "enchantment.minecraft.multishot",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:multishot": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mysticalagriculture:prosperity_gemstone",
+    "mysticalagriculture:awakened_supremium_essence",
+    "mysticalagriculture:awakened_supremium_essence"
+  ],
+  "result": {
+    "id": "mysticalagriculture:awakened_supremium_gemstone"
+  }
+}

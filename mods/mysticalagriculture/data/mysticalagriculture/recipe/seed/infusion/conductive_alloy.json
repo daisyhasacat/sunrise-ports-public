@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "enderio"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "enderio:conductive_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "enderio:conductive_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "enderio:conductive_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "enderio:conductive_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:conductive_alloy_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "enderio:conductive_alloy_ingot",
+    "mysticalagriculture:tertium_essence",
+    "enderio:conductive_alloy_ingot",
+    "mysticalagriculture:tertium_essence",
+    "enderio:conductive_alloy_ingot",
+    "mysticalagriculture:tertium_essence",
+    "enderio:conductive_alloy_ingot",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

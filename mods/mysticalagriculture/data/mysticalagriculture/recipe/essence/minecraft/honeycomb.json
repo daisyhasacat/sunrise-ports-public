@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:honey_essence"
+  },
+  "result": {
+    "id": "minecraft:honeycomb",
+    "count": 6
+  }
+}

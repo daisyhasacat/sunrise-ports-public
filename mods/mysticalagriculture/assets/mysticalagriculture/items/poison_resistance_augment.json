@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/poison_resistance_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13219051
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -8987828
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:soulium_dust"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    8,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "mysticalagriculture:soulium_dust",
+      "count": 8
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "mysticalagriculture:soul_siphoner",
+  "name": "enchantment.mysticalagriculture.soul_siphoner",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "mysticalagriculture:soul_siphoner": 1
+      }
+    }
+  }
+}

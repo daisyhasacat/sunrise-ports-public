@@ -1,0 +1,27 @@
+{
+  "template": "minecraft:netherite_sword",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 6000,
+    "minecraft:enchantable": 18,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:imperium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "minecraft:base_attack_damage",
+        "amount": 17,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "minecraft:base_attack_speed",
+        "amount": -2.8,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ]
+  }
+}

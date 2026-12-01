@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "tconstruct"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:cobalt_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:cobalt_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:cobalt_seeds"
+  ]
+}

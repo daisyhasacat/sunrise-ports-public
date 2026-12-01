@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"c": "minecraft:emerald_block",
+		"d": "minecraft:emerald_block"
+	},
+	"pattern": [
+		"dcd",
+		"c c",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:3_to_4"
+	}
+}

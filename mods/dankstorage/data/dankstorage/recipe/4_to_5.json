@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"c": "minecraft:diamond_block",
+		"d": "minecraft:diamond_block"
+	},
+	"pattern": [
+		"dcd",
+		"c c",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:4_to_5"
+	}
+}

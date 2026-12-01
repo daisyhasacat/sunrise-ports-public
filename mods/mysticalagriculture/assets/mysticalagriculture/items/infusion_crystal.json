@@ -1,0 +1,11 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/infusion_crystal",
+    "tints": [
+      {
+        "type": "mysticalagriculture:crystal"
+      }
+    ]
+  }
+}

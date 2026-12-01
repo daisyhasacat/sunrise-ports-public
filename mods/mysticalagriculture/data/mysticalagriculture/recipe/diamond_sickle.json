@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " I ",
+    "  I",
+    "SI "
+  ],
+  "key": {
+    "I": "#c:gems/diamond",
+    "S": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "mysticalagriculture:diamond_sickle"
+  }
+}

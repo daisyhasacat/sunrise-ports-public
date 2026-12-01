@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:speed_i_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:speed_ii_augment"
+  },
+  "show": [
+    "mysticalagriculture:speed_i_augment",
+    "minecraft:sugar",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:sugar",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:sugar",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:sugar",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

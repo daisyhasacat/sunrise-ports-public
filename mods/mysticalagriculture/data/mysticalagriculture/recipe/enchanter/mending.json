@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    3,
+    256
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:wither_skeleton_skull",
+      "count": 3
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 99
+    }
+  ],
+  "enchantment": "minecraft:mending",
+  "name": "enchantment.minecraft.mending",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:mending": 1
+      }
+    }
+  }
+}

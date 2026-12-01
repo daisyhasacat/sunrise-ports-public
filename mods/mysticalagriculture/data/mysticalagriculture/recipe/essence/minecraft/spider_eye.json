@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "E E",
+    "EEE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:spider_essence"
+  },
+  "result": {
+    "id": "minecraft:spider_eye",
+    "count": 4
+  }
+}

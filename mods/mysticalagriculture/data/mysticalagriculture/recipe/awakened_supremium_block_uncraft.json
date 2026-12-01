@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mysticalagriculture:awakened_supremium_block"
+  ],
+  "result": {
+    "id": "mysticalagriculture:awakened_supremium_essence",
+    "count": 9
+  }
+}

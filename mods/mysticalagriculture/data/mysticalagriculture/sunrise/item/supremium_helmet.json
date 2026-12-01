@@ -1,0 +1,33 @@
+{
+  "template": "minecraft:netherite_helmet",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 3640,
+    "minecraft:enchantable": 20,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:supremium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.helmet",
+        "amount": 5,
+        "operation": "add_value",
+        "slot": "head"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.helmet",
+        "amount": 3.0,
+        "operation": "add_value",
+        "slot": "head"
+      }
+    ],
+    "!minecraft:damage_resistant": {},
+    "minecraft:equippable": {
+      "slot": "head",
+      "asset_id": "mysticalagriculture:supremium",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:netherite_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:netherite_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "minecraft:netherite_ingot",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:netherite_ingot",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:netherite_ingot",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:netherite_ingot",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

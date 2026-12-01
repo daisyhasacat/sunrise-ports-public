@@ -1,0 +1,27 @@
+{
+  "template": "minecraft:iron_block",
+  "properties": {
+    "hardness": 3.5,
+    "explosion_resistance": 3.5,
+    "requires_tool": true,
+    "occludes": false
+  },
+  "state_properties": {
+    "facing": {
+      "type": "enum",
+      "values": [
+        "north",
+        "south",
+        "west",
+        "east"
+      ]
+    },
+    "running": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "facing": "north",
+    "running": "false"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:haste_i_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:redstone"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:haste_ii_augment"
+  },
+  "show": [
+    "mysticalagriculture:haste_i_augment",
+    "minecraft:redstone",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:redstone",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:redstone",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:redstone",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

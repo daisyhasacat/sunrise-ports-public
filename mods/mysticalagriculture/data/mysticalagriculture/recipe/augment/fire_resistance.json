@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:fire_resistance_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:magma_cream",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:magma_cream",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:magma_cream",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:magma_cream",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

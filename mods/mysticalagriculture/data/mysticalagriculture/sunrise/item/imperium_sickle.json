@@ -1,0 +1,36 @@
+{
+  "template": "minecraft:netherite_hoe",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 6000,
+    "minecraft:enchantable": 18,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:imperium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "minecraft:base_attack_damage",
+        "amount": 17,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "minecraft:base_attack_speed",
+        "amount": -3.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:tool": {
+      "rules": [
+        {
+          "blocks": "#mysticalagriculture:mineable/sickle",
+          "speed": 9.5,
+          "correct_for_drops": true
+        }
+      ]
+    }
+  }
+}

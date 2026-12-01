@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/water_essence",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11698470
+      }
+    ]
+  }
+}

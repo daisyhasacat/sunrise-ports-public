@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "CEC",
+    "CCC"
+  ],
+  "key": {
+    "E": "mysticalagriculture:water_essence",
+    "C": "minecraft:green_concrete_powder"
+  },
+  "result": {
+    "id": "minecraft:green_concrete",
+    "count": 8
+  }
+}

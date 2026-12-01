@@ -1,0 +1,17 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    " G ",
+    "ISI",
+    " G "
+  ],
+  "key": {
+    "G": "mysticalagriculture:supremium_gemstone",
+    "I": "mysticalagriculture:supremium_ingot",
+    "S": "mysticalagriculture:imperium_fishing_rod"
+  },
+  "result": {
+    "id": "mysticalagriculture:supremium_fishing_rod"
+  },
+  "transfer": "nbt"
+}

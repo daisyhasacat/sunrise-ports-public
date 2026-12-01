@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "IFI",
+    " B "
+  ],
+  "key": {
+    "E": "mysticalagriculture:inferium_essence",
+    "I": "mysticalagriculture:inferium_ingot",
+    "F": "minecraft:furnace",
+    "B": "mysticalagriculture:inferium_block"
+  },
+  "result": {
+    "id": "mysticalagriculture:inferium_furnace"
+  }
+}

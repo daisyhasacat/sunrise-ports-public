@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:cow_essence"
+  },
+  "result": {
+    "id": "minecraft:beef",
+    "count": 6
+  }
+}

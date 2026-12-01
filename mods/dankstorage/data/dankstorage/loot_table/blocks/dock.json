@@ -1,0 +1,181 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"rolls": 1,
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "dankstorage:dock"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_1",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "1"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_2",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "2"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_3",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "3"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_4",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "4"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_5",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "5"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_6",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "6"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						},
+						{
+							"type": "minecraft:item",
+							"name": "dankstorage:dank_7",
+							"condition": {
+								"type": "minecraft:match_block",
+								"blocks": "dankstorage:dock",
+								"state": {
+									"tier": "7"
+								}
+							},
+							"modifier": {
+								"type": "minecraft:copy_custom_data",
+								"source": "block_entity",
+								"ops": [
+									{
+										"source": "settings",
+										"target": "settings",
+										"op": "replace"
+									}
+								]
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "mysticalagriculture:material/saltpeter"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "mysticalagriculture:material/saltpeter"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "mysticalagriculture:material/saltpeter"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "mysticalagriculture:material/saltpeter"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "mysticalagriculture:material/saltpeter"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:saltpeter_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#mysticalagriculture:material/saltpeter",
+    "mysticalagriculture:prudentium_essence",
+    "#mysticalagriculture:material/saltpeter",
+    "mysticalagriculture:prudentium_essence",
+    "#mysticalagriculture:material/saltpeter",
+    "mysticalagriculture:prudentium_essence",
+    "#mysticalagriculture:material/saltpeter",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

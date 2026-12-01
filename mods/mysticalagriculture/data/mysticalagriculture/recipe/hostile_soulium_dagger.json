@@ -1,0 +1,55 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:soulium_dagger"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:soulium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:zombie",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:soulium_gemstone"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:skeleton",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:soulium_ingot"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:creeper",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:soulium_gemstone"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:spider",
+      "souls": 10.0
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:hostile_soulium_dagger"
+  },
+  "transfer_nbt": true,
+  "show": [
+    "mysticalagriculture:soulium_dagger",
+    "mysticalagriculture:soulium_ingot",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:soulium_gemstone",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:soulium_ingot",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:soulium_gemstone",
+    "mysticalagriculture:soul_jar"
+  ]
+}

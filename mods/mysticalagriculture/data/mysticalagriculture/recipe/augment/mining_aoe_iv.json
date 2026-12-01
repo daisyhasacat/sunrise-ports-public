@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:mining_aoe_iii_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:mining_aoe_iv_augment"
+  },
+  "show": [
+    "mysticalagriculture:mining_aoe_iii_augment",
+    "minecraft:diamond_pickaxe",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_pickaxe",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_pickaxe",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_pickaxe",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

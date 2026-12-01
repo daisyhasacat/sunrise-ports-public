@@ -1,0 +1,10 @@
+{
+  "type": "mysticalagriculture:farmland_till",
+  "ingredients": [
+    "#minecraft:hoes",
+    "minecraft:dirt"
+  ],
+  "result": {
+    "id": "minecraft:farmland"
+  }
+}

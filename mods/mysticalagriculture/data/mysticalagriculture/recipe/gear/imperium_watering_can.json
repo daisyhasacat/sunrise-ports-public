@@ -1,0 +1,19 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "FGF",
+    "ISI",
+    "FGF"
+  ],
+  "key": {
+    "G": "mysticalagriculture:imperium_ingot",
+    "I": "mysticalagriculture:imperium_ingot",
+    "S": "mysticalagriculture:tertium_watering_can",
+    "F": "mysticalagriculture:mystical_fertilizer"
+  },
+  "result": {
+    "id": "mysticalagriculture:imperium_watering_can"
+  },
+  "transfer": "slot",
+  "transfer_slot": 4
+}

@@ -1,0 +1,8 @@
+{
+  "template": "minecraft:diamond_ore",
+  "properties": {
+    "hardness": 3.0,
+    "explosion_resistance": 3.0,
+    "requires_tool": true
+  }
+}

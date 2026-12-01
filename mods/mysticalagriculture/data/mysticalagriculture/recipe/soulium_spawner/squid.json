@@ -1,0 +1,29 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:squid_essence"
+  },
+  "count": 12,
+  "entities": [
+    {
+      "entity": "minecraft:squid",
+      "weight": 9
+    },
+    {
+      "entity": "minecraft:glow_squid",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:squid_essence",
+    "count": 12
+  },
+  "eggs": [
+    {
+      "id": "minecraft:squid_spawn_egg"
+    },
+    {
+      "id": "minecraft:glow_squid_spawn_egg"
+    }
+  ]
+}

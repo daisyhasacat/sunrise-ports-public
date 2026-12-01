@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/pathing_aoe_iii_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8030888
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -5596816
+      }
+    ]
+  }
+}

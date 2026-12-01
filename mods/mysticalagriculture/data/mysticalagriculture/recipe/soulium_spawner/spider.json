@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:spider_essence"
+  },
+  "count": 16,
+  "entities": [
+    {
+      "entity": "minecraft:spider",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:spider_essence",
+    "count": 16
+  },
+  "eggs": [
+    {
+      "id": "minecraft:spider_spawn_egg"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:soulium_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:skeleton",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:skeleton",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:skeleton",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "mysticalagriculture:soul_jar",
+      "soul": "mysticalagriculture:skeleton",
+      "souls": 10.0
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:skeleton_seeds"
+  },
+  "show": [
+    "mysticalagriculture:soulium_seed_base",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence",
+    "mysticalagriculture:soul_jar",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

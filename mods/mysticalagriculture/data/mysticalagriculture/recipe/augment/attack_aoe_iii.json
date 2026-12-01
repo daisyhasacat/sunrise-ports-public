@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:attack_aoe_ii_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_sword"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_sword"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_sword"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "minecraft:diamond_sword"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:attack_aoe_iii_augment"
+  },
+  "show": [
+    "mysticalagriculture:attack_aoe_ii_augment",
+    "minecraft:diamond_sword",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_sword",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_sword",
+    "mysticalagriculture:supremium_essence",
+    "minecraft:diamond_sword",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

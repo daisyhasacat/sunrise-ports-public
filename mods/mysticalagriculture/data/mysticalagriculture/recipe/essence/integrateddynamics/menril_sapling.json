@@ -1,0 +1,32 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    },
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "integrateddynamics"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EFE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:menril_essence",
+    "F": "mysticalagriculture:nature_essence"
+  },
+  "result": {
+    "id": "integrateddynamics:menril_sapling",
+    "count": 8
+  }
+}

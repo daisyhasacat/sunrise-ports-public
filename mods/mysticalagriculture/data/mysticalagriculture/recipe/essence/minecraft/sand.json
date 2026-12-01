@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EF ",
+    "FE ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:fire_essence",
+    "F": "mysticalagriculture:dirt_essence"
+  },
+  "result": {
+    "id": "minecraft:sand",
+    "count": 16
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:slime_essence"
+  },
+  "count": 12,
+  "entities": [
+    {
+      "entity": "minecraft:slime",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:slime_essence",
+    "count": 12
+  },
+  "eggs": [
+    {
+      "id": "minecraft:slime_spawn_egg"
+    }
+  ]
+}

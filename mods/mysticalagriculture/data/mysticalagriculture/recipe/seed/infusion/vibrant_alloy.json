@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "enderio"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "enderio:vibrant_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "enderio:vibrant_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "enderio:vibrant_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "enderio:vibrant_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:vibrant_alloy_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "enderio:vibrant_alloy_ingot",
+    "mysticalagriculture:supremium_essence",
+    "enderio:vibrant_alloy_ingot",
+    "mysticalagriculture:supremium_essence",
+    "enderio:vibrant_alloy_ingot",
+    "mysticalagriculture:supremium_essence",
+    "enderio:vibrant_alloy_ingot",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

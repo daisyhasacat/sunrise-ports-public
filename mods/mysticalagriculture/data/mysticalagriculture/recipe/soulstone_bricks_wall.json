@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "mysticalagriculture:soulstone_bricks"
+  },
+  "result": {
+    "id": "mysticalagriculture:soulstone_bricks_wall",
+    "count": 6
+  }
+}

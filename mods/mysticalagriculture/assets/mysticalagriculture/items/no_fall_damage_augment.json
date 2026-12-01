@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/no_fall_damage_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -16760206
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -16739596
+      }
+    ]
+  }
+}

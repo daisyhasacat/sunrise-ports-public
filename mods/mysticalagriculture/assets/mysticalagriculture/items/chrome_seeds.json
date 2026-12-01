@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/chrome_seeds",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3294787
+      }
+    ]
+  }
+}

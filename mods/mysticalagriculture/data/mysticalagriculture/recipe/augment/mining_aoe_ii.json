@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:mining_aoe_i_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:iron_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:iron_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:iron_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:iron_pickaxe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:mining_aoe_ii_augment"
+  },
+  "show": [
+    "mysticalagriculture:mining_aoe_i_augment",
+    "minecraft:iron_pickaxe",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:iron_pickaxe",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:iron_pickaxe",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:iron_pickaxe",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "template": "minecraft:wheat",
+  "block_item": "mysticalagriculture:knightmetal_seeds",
+  "shapes": {
+    "default": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0.25,
+        1
+      ]
+    ]
+  },
+  "collision_shapes": {
+    "default": []
+  },
+  "item": false
+}

@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:ghast_tear"
+  },
+  "output": {
+    "type": "mysticalagriculture:ghast",
+    "souls": 0.5
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:ghast",
+        "Souls": 0.5
+      }
+    }
+  },
+  "show": [
+    "minecraft:ghast_tear"
+  ]
+}

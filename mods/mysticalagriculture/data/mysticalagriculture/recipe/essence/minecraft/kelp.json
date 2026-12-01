@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EWE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:nature_essence",
+    "W": "mysticalagriculture:water_essence"
+  },
+  "result": {
+    "id": "minecraft:kelp",
+    "count": 8
+  }
+}

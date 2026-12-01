@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:rabbit_essence"
+  },
+  "count": 16,
+  "entities": [
+    {
+      "entity": "minecraft:rabbit",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:rabbit_essence",
+    "count": 16
+  },
+  "eggs": [
+    {
+      "id": "minecraft:rabbit_spawn_egg"
+    }
+  ]
+}

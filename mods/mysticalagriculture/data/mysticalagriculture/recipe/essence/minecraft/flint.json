@@ -1,0 +1,16 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EF ",
+    "FE ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:stone_essence",
+    "F": "mysticalagriculture:fire_essence"
+  },
+  "result": {
+    "id": "minecraft:flint",
+    "count": 8
+  }
+}

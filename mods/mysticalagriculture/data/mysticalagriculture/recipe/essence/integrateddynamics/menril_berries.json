@@ -1,0 +1,31 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    },
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "integrateddynamics"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    " E ",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:menril_essence"
+  },
+  "result": {
+    "id": "integrateddynamics:menril_berries",
+    "count": 8
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:tropical_fish"
+  },
+  "output": {
+    "type": "mysticalagriculture:fish",
+    "souls": 0.5
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:fish",
+        "Souls": 0.5
+      }
+    }
+  },
+  "show": [
+    "minecraft:tropical_fish"
+  ]
+}

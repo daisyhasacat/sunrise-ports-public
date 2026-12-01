@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:end_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:end_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:end_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "mysticalagriculture:end_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:end_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "mysticalagriculture:end_agglomeratio",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:end_agglomeratio",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:end_agglomeratio",
+    "mysticalagriculture:imperium_essence",
+    "mysticalagriculture:end_agglomeratio",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

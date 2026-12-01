@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EDE",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:coral_essence",
+    "D": "#c:dyes/red"
+  },
+  "result": {
+    "id": "minecraft:fire_coral",
+    "count": 8
+  }
+}

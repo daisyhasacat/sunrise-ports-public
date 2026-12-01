@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:unattuned_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:iron_shovel"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:iron_shovel"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:iron_shovel"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "minecraft:iron_shovel"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:pathing_aoe_i_augment"
+  },
+  "show": [
+    "mysticalagriculture:unattuned_augment",
+    "minecraft:iron_shovel",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:iron_shovel",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:iron_shovel",
+    "mysticalagriculture:inferium_essence",
+    "minecraft:iron_shovel",
+    "mysticalagriculture:inferium_essence"
+  ]
+}

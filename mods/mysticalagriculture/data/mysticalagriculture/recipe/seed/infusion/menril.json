@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "integrateddynamics"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "integrateddynamics"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "integrateddynamics:menril_berries"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "integrateddynamics:menril_berries"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "integrateddynamics:menril_berries"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "item": "integrateddynamics:menril_berries"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:menril_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "integrateddynamics:menril_berries",
+    "mysticalagriculture:prudentium_essence",
+    "integrateddynamics:menril_berries",
+    "mysticalagriculture:prudentium_essence",
+    "integrateddynamics:menril_berries",
+    "mysticalagriculture:prudentium_essence",
+    "integrateddynamics:menril_berries",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#I#",
+    " # "
+  ],
+  "key": {
+    "#": "mysticalagriculture:prosperity_shard",
+    "I": "#c:ingots/iron"
+  },
+  "result": {
+    "id": "mysticalagriculture:prosperity_ingot"
+  }
+}

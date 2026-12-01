@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:bow",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 6000,
+    "minecraft:enchantable": 18,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:imperium_ingot"
+    },
+    "minecraft:consumable": {
+      "consume_seconds": 3600.0,
+      "animation": "bow",
+      "has_consume_particles": false,
+      "sound": "minecraft:intentionally_empty"
+    }
+  }
+}

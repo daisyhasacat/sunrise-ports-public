@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "astralsorcery"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "astralsorcery"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "astralsorcery:rock_crystal"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "astralsorcery:rock_crystal"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "astralsorcery:rock_crystal"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "astralsorcery:rock_crystal"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:rock_crystal_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "astralsorcery:rock_crystal",
+    "mysticalagriculture:supremium_essence",
+    "astralsorcery:rock_crystal",
+    "mysticalagriculture:supremium_essence",
+    "astralsorcery:rock_crystal",
+    "mysticalagriculture:supremium_essence",
+    "astralsorcery:rock_crystal",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

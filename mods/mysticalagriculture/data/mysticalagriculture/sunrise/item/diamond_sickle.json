@@ -1,0 +1,30 @@
+{
+  "template": "minecraft:diamond_hoe",
+  "components": {
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "minecraft:base_attack_damage",
+        "amount": 7,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "minecraft:base_attack_speed",
+        "amount": -3.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:tool": {
+      "rules": [
+        {
+          "blocks": "#mysticalagriculture:mineable/sickle",
+          "speed": 4.0,
+          "correct_for_drops": true
+        }
+      ]
+    }
+  }
+}

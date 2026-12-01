@@ -1,0 +1,24 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "powah"
+        }
+      ]
+    }
+  ],
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:niotic_crystal_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:niotic_crystal_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:niotic_crystal_seeds"
+  ]
+}

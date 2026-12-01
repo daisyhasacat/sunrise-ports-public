@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "IFI",
+    " B "
+  ],
+  "key": {
+    "E": "mysticalagriculture:imperium_essence",
+    "I": "mysticalagriculture:imperium_ingot",
+    "F": "mysticalagriculture:tertium_furnace",
+    "B": "mysticalagriculture:imperium_block"
+  },
+  "result": {
+    "id": "mysticalagriculture:imperium_furnace"
+  }
+}

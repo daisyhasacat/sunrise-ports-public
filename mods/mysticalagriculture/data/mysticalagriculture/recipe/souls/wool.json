@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "tag": "minecraft:wool"
+  },
+  "output": {
+    "type": "mysticalagriculture:sheep",
+    "souls": 0.2
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:sheep",
+        "Souls": 0.2
+      }
+    }
+  },
+  "show": [
+    "#minecraft:wool"
+  ]
+}

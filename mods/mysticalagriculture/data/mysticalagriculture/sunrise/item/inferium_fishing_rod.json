@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:fishing_rod",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 2000,
+    "minecraft:enchantable": 12,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:inferium_ingot"
+    }
+  }
+}

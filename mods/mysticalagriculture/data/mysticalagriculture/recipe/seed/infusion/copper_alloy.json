@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "enderio"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "enderio:copper_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "enderio:copper_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "enderio:copper_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "enderio:copper_alloy_ingot"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:copper_alloy_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "enderio:copper_alloy_ingot",
+    "mysticalagriculture:tertium_essence",
+    "enderio:copper_alloy_ingot",
+    "mysticalagriculture:tertium_essence",
+    "enderio:copper_alloy_ingot",
+    "mysticalagriculture:tertium_essence",
+    "enderio:copper_alloy_ingot",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

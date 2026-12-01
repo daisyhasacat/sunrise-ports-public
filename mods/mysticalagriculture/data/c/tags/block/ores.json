@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "#c:ores/inferium",
+      "required": false
+    },
+    {
+      "id": "#c:ores/prosperity",
+      "required": false
+    },
+    {
+      "id": "#c:ores/soulium",
+      "required": false
+    }
+  ]
+}

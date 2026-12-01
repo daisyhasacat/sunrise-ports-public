@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "output": {
+    "type": "mysticalagriculture:zombie",
+    "souls": 0.5
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:zombie",
+        "Souls": 0.5
+      }
+    }
+  },
+  "show": [
+    "minecraft:rotten_flesh"
+  ]
+}

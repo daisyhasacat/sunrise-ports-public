@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/mithril_essence",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -10118469
+      }
+    ]
+  }
+}

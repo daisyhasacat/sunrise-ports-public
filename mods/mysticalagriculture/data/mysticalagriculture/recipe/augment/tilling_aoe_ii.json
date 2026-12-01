@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:tilling_aoe_i_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:iron_hoe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:iron_hoe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:iron_hoe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "minecraft:iron_hoe"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:tilling_aoe_ii_augment"
+  },
+  "show": [
+    "mysticalagriculture:tilling_aoe_i_augment",
+    "minecraft:iron_hoe",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:iron_hoe",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:iron_hoe",
+    "mysticalagriculture:tertium_essence",
+    "minecraft:iron_hoe",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "#c:nuggets/prosperity",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/inferium",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/prudentium",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/tertium",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/imperium",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/supremium",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/awakened_supremium",
+      "required": false
+    },
+    {
+      "id": "#c:nuggets/soulium",
+      "required": false
+    }
+  ]
+}

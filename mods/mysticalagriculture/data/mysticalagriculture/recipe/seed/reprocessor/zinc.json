@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:zinc_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:zinc_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:zinc_seeds"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "template": "minecraft:netherite_leggings",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 900,
+    "minecraft:enchantable": 14,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:prudentium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.leggings",
+        "amount": 7,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.leggings",
+        "amount": 2.25,
+        "operation": "add_value",
+        "slot": "legs"
+      }
+    ],
+    "!minecraft:damage_resistant": {},
+    "minecraft:equippable": {
+      "slot": "legs",
+      "asset_id": "mysticalagriculture:prudentium",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    }
+  }
+}

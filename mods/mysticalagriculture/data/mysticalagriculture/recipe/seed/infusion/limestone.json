@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "chisel"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "create"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "mysticalagriculture:material/limestone"
+      }
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "tag": "mysticalagriculture:material/limestone"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "mysticalagriculture:material/limestone"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "mysticalagriculture:material/limestone"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    },
+    {
+      "tag": "mysticalagriculture:material/limestone"
+    },
+    {
+      "item": "mysticalagriculture:prudentium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:limestone_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "#mysticalagriculture:material/limestone",
+    "mysticalagriculture:prudentium_essence",
+    "#mysticalagriculture:material/limestone",
+    "mysticalagriculture:prudentium_essence",
+    "#mysticalagriculture:material/limestone",
+    "mysticalagriculture:prudentium_essence",
+    "#mysticalagriculture:material/limestone",
+    "mysticalagriculture:prudentium_essence"
+  ]
+}

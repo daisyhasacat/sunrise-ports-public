@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/fire_essence",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2470579
+      }
+    ]
+  }
+}

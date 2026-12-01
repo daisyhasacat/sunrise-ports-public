@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mysticalagriculture:item/attack_aoe_i_augment",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9425619
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -39322
+      }
+    ]
+  }
+}

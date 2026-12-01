@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:chicken_essence"
+  },
+  "count": 12,
+  "entities": [
+    {
+      "entity": "minecraft:chicken",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:chicken_essence",
+    "count": 12
+  },
+  "eggs": [
+    {
+      "id": "minecraft:chicken_spawn_egg"
+    }
+  ]
+}

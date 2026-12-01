@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  E",
+    " S ",
+    "R  "
+  ],
+  "key": {
+    "S": "#c:rods/wooden",
+    "R": "#c:stones",
+    "E": "mysticalagriculture:inferium_essence"
+  },
+  "result": {
+    "id": "mysticalagriculture:wand"
+  }
+}

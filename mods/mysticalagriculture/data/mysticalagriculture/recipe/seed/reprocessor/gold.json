@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:gold_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:gold_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:gold_seeds"
+  ]
+}

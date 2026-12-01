@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:fire_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:fire_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:fire_seeds"
+  ]
+}

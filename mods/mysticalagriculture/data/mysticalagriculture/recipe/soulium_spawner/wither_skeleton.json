@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:wither_skeleton_essence"
+  },
+  "count": 32,
+  "entities": [
+    {
+      "entity": "minecraft:wither_skeleton",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:wither_skeleton_essence",
+    "count": 32
+  },
+  "eggs": [
+    {
+      "id": "minecraft:wither_skeleton_spawn_egg"
+    }
+  ]
+}

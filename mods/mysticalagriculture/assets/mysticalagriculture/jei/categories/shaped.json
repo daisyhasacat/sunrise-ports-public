@@ -1,0 +1,1961 @@
+{
+  "id": "mysticalagriculture:shaped",
+  "title": "container.crafting",
+  "icon": "minecraft:crafting_table",
+  "catalysts": [
+    "minecraft:crafting_table",
+    "minecraft:crafter"
+  ],
+  "recipes": [
+    {
+      "id": "mysticalagriculture:essence/minecraft/acacia_log",
+      "c1": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:wood_essence",
+      "c7": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:acacia_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/acacia_sapling",
+      "c1": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c7": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:acacia_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/apple",
+      "c0": "mysticalagriculture:nature_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c8": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:apple",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/arrow",
+      "c0": "mysticalagriculture:skeleton_essence",
+      "c1": "mysticalagriculture:skeleton_essence",
+      "c2": "mysticalagriculture:skeleton_essence",
+      "result": {
+        "id": "minecraft:arrow",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/bamboo",
+      "c2": "mysticalagriculture:nature_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c6": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:bamboo",
+        "count": 12
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/beef",
+      "c0": "mysticalagriculture:cow_essence",
+      "c1": "mysticalagriculture:cow_essence",
+      "c2": "mysticalagriculture:cow_essence",
+      "result": {
+        "id": "minecraft:beef",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/beetroot",
+      "c0": "mysticalagriculture:nature_essence",
+      "c3": "mysticalagriculture:nature_essence",
+      "c6": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:beetroot",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/birch_log",
+      "c6": "mysticalagriculture:wood_essence",
+      "c7": "mysticalagriculture:wood_essence",
+      "c8": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:birch_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/birch_sapling",
+      "c6": "mysticalagriculture:wood_essence",
+      "c7": "mysticalagriculture:nature_essence",
+      "c8": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:birch_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/black_dye",
+      "c3": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:black_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/blue_dye",
+      "c4": "mysticalagriculture:dye_essence",
+      "c6": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:blue_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/brown_dye",
+      "c2": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:brown_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/brown_mushroom",
+      "c0": "mysticalagriculture:nature_essence",
+      "c1": "mysticalagriculture:dirt_essence",
+      "c2": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:brown_mushroom",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/carrot",
+      "c6": "mysticalagriculture:nature_essence",
+      "c7": "mysticalagriculture:nature_essence",
+      "c8": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:carrot",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/cherry_log",
+      "c2": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:wood_essence",
+      "c6": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:cherry_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/cherry_sapling",
+      "c2": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c6": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:cherry_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/chicken",
+      "c0": "mysticalagriculture:chicken_essence",
+      "c1": "mysticalagriculture:chicken_essence",
+      "c2": "mysticalagriculture:chicken_essence",
+      "result": {
+        "id": "minecraft:chicken",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/chorus_fruit",
+      "c0": "mysticalagriculture:end_essence",
+      "c1": "mysticalagriculture:nature_essence",
+      "c2": "mysticalagriculture:end_essence",
+      "result": {
+        "id": "minecraft:chorus_fruit",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/clay_ball",
+      "c0": "mysticalagriculture:water_essence",
+      "c1": "mysticalagriculture:dirt_essence",
+      "c3": "mysticalagriculture:dirt_essence",
+      "c4": "mysticalagriculture:water_essence",
+      "result": {
+        "id": "minecraft:clay_ball",
+        "count": 24
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/cocoa_beans",
+      "c2": "mysticalagriculture:nature_essence",
+      "c5": "mysticalagriculture:nature_essence",
+      "c8": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:cocoa_beans",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/cod",
+      "c0": "mysticalagriculture:fish_essence",
+      "c1": "mysticalagriculture:fish_essence",
+      "c2": "mysticalagriculture:fish_essence",
+      "result": {
+        "id": "minecraft:cod",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/crimson_fungus",
+      "c0": "mysticalagriculture:nature_essence",
+      "c3": "mysticalagriculture:nether_essence",
+      "c6": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:crimson_fungus",
+        "count": 4
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/crimson_stem",
+      "c0": "mysticalagriculture:wood_essence",
+      "c3": "mysticalagriculture:nether_essence",
+      "c6": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:crimson_stem",
+        "count": 12
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/cyan_dye",
+      "c0": "mysticalagriculture:dye_essence",
+      "c2": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:cyan_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/dark_oak_log",
+      "c2": "mysticalagriculture:wood_essence",
+      "c5": "mysticalagriculture:wood_essence",
+      "c8": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:dark_oak_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/dark_oak_sapling",
+      "c2": "mysticalagriculture:wood_essence",
+      "c5": "mysticalagriculture:nature_essence",
+      "c8": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:dark_oak_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/egg",
+      "c6": "mysticalagriculture:chicken_essence",
+      "c7": "mysticalagriculture:chicken_essence",
+      "c8": "mysticalagriculture:chicken_essence",
+      "result": {
+        "id": "minecraft:egg",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/feather",
+      "c3": "mysticalagriculture:chicken_essence",
+      "c4": "mysticalagriculture:chicken_essence",
+      "c5": "mysticalagriculture:chicken_essence",
+      "result": {
+        "id": "minecraft:feather",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/flint",
+      "c0": "mysticalagriculture:stone_essence",
+      "c1": "mysticalagriculture:fire_essence",
+      "c3": "mysticalagriculture:fire_essence",
+      "c4": "mysticalagriculture:stone_essence",
+      "result": {
+        "id": "minecraft:flint",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/gravel",
+      "c0": "mysticalagriculture:dirt_essence",
+      "c1": "mysticalagriculture:stone_essence",
+      "c3": "mysticalagriculture:stone_essence",
+      "c4": "mysticalagriculture:dirt_essence",
+      "result": {
+        "id": "minecraft:gravel",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/gray_dye",
+      "c2": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c6": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:gray_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/green_dye",
+      "c2": "mysticalagriculture:dye_essence",
+      "c3": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:green_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/gunpowder",
+      "c0": "mysticalagriculture:creeper_essence",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c2": "mysticalagriculture:creeper_essence",
+      "result": {
+        "id": "minecraft:gunpowder",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/heart_of_the_sea",
+      "c0": "mysticalagriculture:squid_essence",
+      "c1": "mysticalagriculture:diamond_essence",
+      "c2": "mysticalagriculture:prismarine_essence",
+      "c3": "mysticalagriculture:diamond_essence",
+      "c4": "minecraft:nautilus_shell",
+      "c5": "mysticalagriculture:diamond_essence",
+      "c6": "mysticalagriculture:prismarine_essence",
+      "c7": "mysticalagriculture:diamond_essence",
+      "c8": "mysticalagriculture:squid_essence",
+      "result": {
+        "id": "minecraft:heart_of_the_sea"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/honeycomb",
+      "c0": "mysticalagriculture:honey_essence",
+      "c1": "mysticalagriculture:honey_essence",
+      "c2": "mysticalagriculture:honey_essence",
+      "result": {
+        "id": "minecraft:honeycomb",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/ink_sac",
+      "c0": "mysticalagriculture:squid_essence",
+      "c1": "mysticalagriculture:squid_essence",
+      "c2": "mysticalagriculture:squid_essence",
+      "result": {
+        "id": "minecraft:ink_sac",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/jungle_log",
+      "c0": "mysticalagriculture:wood_essence",
+      "c3": "mysticalagriculture:wood_essence",
+      "c6": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:jungle_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/jungle_sapling",
+      "c0": "mysticalagriculture:wood_essence",
+      "c3": "mysticalagriculture:nature_essence",
+      "c6": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:jungle_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/kelp",
+      "c0": "mysticalagriculture:nature_essence",
+      "c1": "mysticalagriculture:water_essence",
+      "c2": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:kelp",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/leather",
+      "c3": "mysticalagriculture:cow_essence",
+      "c4": "mysticalagriculture:cow_essence",
+      "c5": "mysticalagriculture:cow_essence",
+      "result": {
+        "id": "minecraft:leather",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/light_blue_dye",
+      "c0": "mysticalagriculture:dye_essence",
+      "c3": "mysticalagriculture:dye_essence",
+      "c6": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:light_blue_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/light_gray_dye",
+      "c1": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:light_gray_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/lime_dye",
+      "c2": "mysticalagriculture:dye_essence",
+      "c5": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:lime_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/magenta_dye",
+      "c6": "mysticalagriculture:dye_essence",
+      "c7": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:magenta_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/mangrove_log",
+      "c0": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:wood_essence",
+      "c8": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:mangrove_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/mangrove_propagule",
+      "c0": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c8": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:mangrove_propagule",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_11",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/gray",
+      "result": {
+        "id": "minecraft:music_disc_11"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_13",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/yellow",
+      "result": {
+        "id": "minecraft:music_disc_13"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_5",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:deepslate_essence",
+      "c3": "mysticalagriculture:end_essence",
+      "c4": "#c:dyes/cyan",
+      "result": {
+        "id": "minecraft:music_disc_5"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_blocks",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/orange",
+      "result": {
+        "id": "minecraft:music_disc_blocks"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_cat",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/lime",
+      "result": {
+        "id": "minecraft:music_disc_cat"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_chirp",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/red",
+      "result": {
+        "id": "minecraft:music_disc_chirp"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_far",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/cyan",
+      "result": {
+        "id": "minecraft:music_disc_far"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_mall",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/purple",
+      "result": {
+        "id": "minecraft:music_disc_mall"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_mellohi",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/magenta",
+      "result": {
+        "id": "minecraft:music_disc_mellohi"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_otherside",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:stone_essence",
+      "c3": "mysticalagriculture:enderman_essence",
+      "c4": "#c:dyes/cyan",
+      "result": {
+        "id": "minecraft:music_disc_otherside"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_pigstep",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:nether_essence",
+      "c3": "mysticalagriculture:netherite_essence",
+      "c4": "mysticalagriculture:gold_essence",
+      "result": {
+        "id": "minecraft:music_disc_pigstep"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_relic",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:stone_essence",
+      "c3": "mysticalagriculture:copper_essence",
+      "c4": "mysticalagriculture:diamond_essence",
+      "result": {
+        "id": "minecraft:music_disc_relic"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_stal",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/black",
+      "result": {
+        "id": "minecraft:music_disc_stal"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_strad",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/white",
+      "result": {
+        "id": "minecraft:music_disc_strad"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_wait",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/light_blue",
+      "result": {
+        "id": "minecraft:music_disc_wait"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/music_disc_ward",
+      "c0": "mysticalagriculture:blank_record",
+      "c1": "mysticalagriculture:creeper_essence",
+      "c3": "mysticalagriculture:skeleton_essence",
+      "c4": "#c:dyes/green",
+      "result": {
+        "id": "minecraft:music_disc_ward"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/mutton",
+      "c0": "mysticalagriculture:sheep_essence",
+      "c1": "mysticalagriculture:sheep_essence",
+      "c2": "mysticalagriculture:sheep_essence",
+      "result": {
+        "id": "minecraft:mutton",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/nether_wart",
+      "c0": "mysticalagriculture:nether_essence",
+      "c1": "mysticalagriculture:nature_essence",
+      "c2": "mysticalagriculture:nether_essence",
+      "result": {
+        "id": "minecraft:nether_wart",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/oak_log",
+      "c0": "mysticalagriculture:wood_essence",
+      "c1": "mysticalagriculture:wood_essence",
+      "c2": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:oak_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/oak_sapling",
+      "c0": "mysticalagriculture:wood_essence",
+      "c1": "mysticalagriculture:nature_essence",
+      "c2": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:oak_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/orange_dye",
+      "c3": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c5": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:orange_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/pink_dye",
+      "c0": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c8": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:pink_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/poisonous_potato",
+      "c0": "minecraft:potato",
+      "c1": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:poisonous_potato"
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/porkchop",
+      "c0": "mysticalagriculture:pig_essence",
+      "c1": "mysticalagriculture:pig_essence",
+      "c2": "mysticalagriculture:pig_essence",
+      "result": {
+        "id": "minecraft:porkchop",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/potato",
+      "c3": "mysticalagriculture:nature_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c5": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:potato",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/prismarine_crystals",
+      "c3": "mysticalagriculture:prismarine_essence",
+      "c4": "mysticalagriculture:prismarine_essence",
+      "c5": "mysticalagriculture:prismarine_essence",
+      "result": {
+        "id": "minecraft:prismarine_crystals",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/prismarine_shard",
+      "c0": "mysticalagriculture:prismarine_essence",
+      "c1": "mysticalagriculture:prismarine_essence",
+      "c2": "mysticalagriculture:prismarine_essence",
+      "result": {
+        "id": "minecraft:prismarine_shard",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/purple_dye",
+      "c2": "mysticalagriculture:dye_essence",
+      "c5": "mysticalagriculture:dye_essence",
+      "c7": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:purple_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/rabbit",
+      "c0": "mysticalagriculture:rabbit_essence",
+      "c1": "mysticalagriculture:rabbit_essence",
+      "c2": "mysticalagriculture:rabbit_essence",
+      "result": {
+        "id": "minecraft:rabbit",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/rabbit_foot",
+      "c3": "mysticalagriculture:rabbit_essence",
+      "c4": "mysticalagriculture:rabbit_essence",
+      "c5": "mysticalagriculture:rabbit_essence",
+      "result": {
+        "id": "minecraft:rabbit_foot",
+        "count": 3
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/rabbit_hide",
+      "c6": "mysticalagriculture:rabbit_essence",
+      "c7": "mysticalagriculture:rabbit_essence",
+      "c8": "mysticalagriculture:rabbit_essence",
+      "result": {
+        "id": "minecraft:rabbit_hide",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/red_dye",
+      "c2": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c7": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:red_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/red_mushroom",
+      "c1": "mysticalagriculture:nature_essence",
+      "c4": "mysticalagriculture:dirt_essence",
+      "c7": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:red_mushroom",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/red_sand",
+      "c0": "mysticalagriculture:dirt_essence",
+      "c1": "mysticalagriculture:fire_essence",
+      "c3": "mysticalagriculture:fire_essence",
+      "c4": "mysticalagriculture:dirt_essence",
+      "result": {
+        "id": "minecraft:red_sand",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/rotten_flesh",
+      "c0": "mysticalagriculture:zombie_essence",
+      "c1": "mysticalagriculture:zombie_essence",
+      "c2": "mysticalagriculture:zombie_essence",
+      "result": {
+        "id": "minecraft:rotten_flesh",
+        "count": 12
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/salmon",
+      "c3": "mysticalagriculture:fish_essence",
+      "c4": "mysticalagriculture:fish_essence",
+      "c5": "mysticalagriculture:fish_essence",
+      "result": {
+        "id": "minecraft:salmon",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/sand",
+      "c0": "mysticalagriculture:fire_essence",
+      "c1": "mysticalagriculture:dirt_essence",
+      "c3": "mysticalagriculture:dirt_essence",
+      "c4": "mysticalagriculture:fire_essence",
+      "result": {
+        "id": "minecraft:sand",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/slime_ball",
+      "c0": "mysticalagriculture:slime_essence",
+      "c1": "mysticalagriculture:slime_essence",
+      "c2": "mysticalagriculture:slime_essence",
+      "result": {
+        "id": "minecraft:slime_ball",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/spruce_log",
+      "c3": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:wood_essence",
+      "c5": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:spruce_log",
+        "count": 16
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/spruce_sapling",
+      "c3": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c5": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:spruce_sapling",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/string",
+      "c0": "mysticalagriculture:spider_essence",
+      "c1": "mysticalagriculture:spider_essence",
+      "c2": "mysticalagriculture:spider_essence",
+      "result": {
+        "id": "minecraft:string",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/tropical_fish",
+      "c6": "mysticalagriculture:fish_essence",
+      "c7": "mysticalagriculture:fish_essence",
+      "c8": "mysticalagriculture:fish_essence",
+      "result": {
+        "id": "minecraft:tropical_fish",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/vine",
+      "c1": "mysticalagriculture:nature_essence",
+      "c4": "mysticalagriculture:nature_essence",
+      "c7": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:vine",
+        "count": 12
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/warped_fungus",
+      "c1": "mysticalagriculture:nature_essence",
+      "c4": "mysticalagriculture:nether_essence",
+      "c7": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:warped_fungus",
+        "count": 4
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/warped_stem",
+      "c1": "mysticalagriculture:wood_essence",
+      "c4": "mysticalagriculture:nether_essence",
+      "c7": "mysticalagriculture:wood_essence",
+      "result": {
+        "id": "minecraft:warped_stem",
+        "count": 12
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/wheat",
+      "c0": "mysticalagriculture:nature_essence",
+      "c1": "mysticalagriculture:nature_essence",
+      "c2": "mysticalagriculture:nature_essence",
+      "result": {
+        "id": "minecraft:wheat",
+        "count": 8
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/white_dye",
+      "c0": "mysticalagriculture:dye_essence",
+      "c1": "mysticalagriculture:dye_essence",
+      "c2": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:white_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:essence/minecraft/yellow_dye",
+      "c1": "mysticalagriculture:dye_essence",
+      "c4": "mysticalagriculture:dye_essence",
+      "c7": "mysticalagriculture:dye_essence",
+      "result": {
+        "id": "minecraft:yellow_dye",
+        "count": 6
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_axe",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_axe",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_axe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_boots",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_boots",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_boots"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_bow",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_bow",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_bow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_chestplate",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_chestplate",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_chestplate"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_crossbow",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_crossbow",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_crossbow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_fishing_rod",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_fishing_rod",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_fishing_rod"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_helmet",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_helmet",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_helmet"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_hoe",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_hoe",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_hoe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_leggings",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_leggings",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_leggings"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_pickaxe",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_pickaxe",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_pickaxe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_scythe",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_scythe",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_scythe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_shears",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_shears",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_shears"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_shovel",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_shovel",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_shovel"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_sickle",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_sickle",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_sickle"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_sword",
+      "c1": "mysticalagriculture:imperium_gemstone",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_sword",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c7": "mysticalagriculture:imperium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:imperium_sword"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/imperium_watering_can",
+      "c0": "mysticalagriculture:mystical_fertilizer",
+      "c1": "mysticalagriculture:imperium_ingot",
+      "c2": "mysticalagriculture:mystical_fertilizer",
+      "c3": "mysticalagriculture:imperium_ingot",
+      "c4": "mysticalagriculture:tertium_watering_can",
+      "c5": "mysticalagriculture:imperium_ingot",
+      "c6": "mysticalagriculture:mystical_fertilizer",
+      "c7": "mysticalagriculture:imperium_ingot",
+      "c8": "mysticalagriculture:mystical_fertilizer",
+      "result": {
+        "id": "mysticalagriculture:imperium_watering_can"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_axe",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_axe",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_axe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_boots",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_boots",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_boots"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_bow",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:bow",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_bow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_chestplate",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_chestplate",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_chestplate"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_crossbow",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:crossbow",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_crossbow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_fishing_rod",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:fishing_rod",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_fishing_rod"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_helmet",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_helmet",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_helmet"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_hoe",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_hoe",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_hoe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_leggings",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_leggings",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_leggings"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_pickaxe",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_pickaxe",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_pickaxe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_scythe",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "#mysticalagriculture:diamond_scythes",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_scythe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_shears",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:shears",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_shears"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_shovel",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_shovel",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_shovel"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_sickle",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "#mysticalagriculture:diamond_sickles",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_sickle"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_sword",
+      "c1": "mysticalagriculture:inferium_gemstone",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "minecraft:diamond_sword",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c7": "mysticalagriculture:inferium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:inferium_sword"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/inferium_watering_can",
+      "c0": "mysticalagriculture:mystical_fertilizer",
+      "c1": "mysticalagriculture:inferium_ingot",
+      "c2": "mysticalagriculture:mystical_fertilizer",
+      "c3": "mysticalagriculture:inferium_ingot",
+      "c4": "#mysticalagriculture:watering_cans",
+      "c5": "mysticalagriculture:inferium_ingot",
+      "c6": "mysticalagriculture:mystical_fertilizer",
+      "c7": "mysticalagriculture:inferium_ingot",
+      "c8": "mysticalagriculture:mystical_fertilizer",
+      "result": {
+        "id": "mysticalagriculture:inferium_watering_can"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_axe",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_axe",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_axe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_boots",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_boots",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_boots"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_bow",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_bow",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_bow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_chestplate",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_chestplate",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_chestplate"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_crossbow",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_crossbow",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_crossbow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_fishing_rod",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_fishing_rod",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_fishing_rod"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_helmet",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_helmet",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_helmet"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_hoe",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_hoe",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_hoe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_leggings",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_leggings",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_leggings"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_pickaxe",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_pickaxe",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_pickaxe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_scythe",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_scythe",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_scythe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_shears",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_shears",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_shears"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_shovel",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_shovel",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_shovel"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_sickle",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_sickle",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_sickle"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_sword",
+      "c1": "mysticalagriculture:prudentium_gemstone",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_sword",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c7": "mysticalagriculture:prudentium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:prudentium_sword"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/prudentium_watering_can",
+      "c0": "mysticalagriculture:mystical_fertilizer",
+      "c1": "mysticalagriculture:prudentium_ingot",
+      "c2": "mysticalagriculture:mystical_fertilizer",
+      "c3": "mysticalagriculture:prudentium_ingot",
+      "c4": "mysticalagriculture:inferium_watering_can",
+      "c5": "mysticalagriculture:prudentium_ingot",
+      "c6": "mysticalagriculture:mystical_fertilizer",
+      "c7": "mysticalagriculture:prudentium_ingot",
+      "c8": "mysticalagriculture:mystical_fertilizer",
+      "result": {
+        "id": "mysticalagriculture:prudentium_watering_can"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_axe",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_axe",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_axe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_boots",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_boots",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_boots"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_bow",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_bow",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_bow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_chestplate",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_chestplate",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_chestplate"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_crossbow",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_crossbow",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_crossbow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_fishing_rod",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_fishing_rod",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_fishing_rod"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_helmet",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_helmet",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_helmet"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_hoe",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_hoe",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_hoe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_leggings",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_leggings",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_leggings"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_pickaxe",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_pickaxe",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_pickaxe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_scythe",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_scythe",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_scythe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_shears",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_shears",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_shears"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_shovel",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_shovel",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_shovel"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_sickle",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_sickle",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_sickle"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_sword",
+      "c1": "mysticalagriculture:supremium_gemstone",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_sword",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c7": "mysticalagriculture:supremium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:supremium_sword"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/supremium_watering_can",
+      "c0": "mysticalagriculture:mystical_fertilizer",
+      "c1": "mysticalagriculture:supremium_ingot",
+      "c2": "mysticalagriculture:mystical_fertilizer",
+      "c3": "mysticalagriculture:supremium_ingot",
+      "c4": "mysticalagriculture:imperium_watering_can",
+      "c5": "mysticalagriculture:supremium_ingot",
+      "c6": "mysticalagriculture:mystical_fertilizer",
+      "c7": "mysticalagriculture:supremium_ingot",
+      "c8": "mysticalagriculture:mystical_fertilizer",
+      "result": {
+        "id": "mysticalagriculture:supremium_watering_can"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_axe",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_axe",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_axe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_boots",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_boots",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_boots"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_bow",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_bow",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_bow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_chestplate",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_chestplate",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_chestplate"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_crossbow",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_crossbow",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_crossbow"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_fishing_rod",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_fishing_rod",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_fishing_rod"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_helmet",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_helmet",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_helmet"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_hoe",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_hoe",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_hoe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_leggings",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_leggings",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_leggings"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_pickaxe",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_pickaxe",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_pickaxe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_scythe",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_scythe",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_scythe"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_shears",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_shears",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_shears"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_shovel",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_shovel",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_shovel"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_sickle",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_sickle",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_sickle"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_sword",
+      "c1": "mysticalagriculture:tertium_gemstone",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_sword",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c7": "mysticalagriculture:tertium_gemstone",
+      "result": {
+        "id": "mysticalagriculture:tertium_sword"
+      }
+    },
+    {
+      "id": "mysticalagriculture:gear/tertium_watering_can",
+      "c0": "mysticalagriculture:mystical_fertilizer",
+      "c1": "mysticalagriculture:tertium_ingot",
+      "c2": "mysticalagriculture:mystical_fertilizer",
+      "c3": "mysticalagriculture:tertium_ingot",
+      "c4": "mysticalagriculture:prudentium_watering_can",
+      "c5": "mysticalagriculture:tertium_ingot",
+      "c6": "mysticalagriculture:mystical_fertilizer",
+      "c7": "mysticalagriculture:tertium_ingot",
+      "c8": "mysticalagriculture:mystical_fertilizer",
+      "result": {
+        "id": "mysticalagriculture:tertium_watering_can"
+      }
+    },
+    {
+      "id": "mysticalagriculture:soulium_dagger",
+      "c1": "mysticalagriculture:soulium_dust",
+      "c3": "mysticalagriculture:soulium_ingot",
+      "c4": "minecraft:golden_sword",
+      "c5": "mysticalagriculture:soulium_ingot",
+      "c7": "mysticalagriculture:soulium_dust",
+      "result": {
+        "id": "mysticalagriculture:soulium_dagger"
+      }
+    }
+  ],
+  "size": [
+    116,
+    54
+  ],
+  "arrow": [
+    61,
+    19
+  ],
+  "shapeless": false,
+  "slots": [
+    {
+      "x": 1,
+      "y": 1,
+      "role": "input",
+      "path": "c0",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 19,
+      "y": 1,
+      "role": "input",
+      "path": "c1",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 37,
+      "y": 1,
+      "role": "input",
+      "path": "c2",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 1,
+      "y": 19,
+      "role": "input",
+      "path": "c3",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 19,
+      "y": 19,
+      "role": "input",
+      "path": "c4",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 37,
+      "y": 19,
+      "role": "input",
+      "path": "c5",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 1,
+      "y": 37,
+      "role": "input",
+      "path": "c6",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 19,
+      "y": 37,
+      "role": "input",
+      "path": "c7",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 37,
+      "y": 37,
+      "role": "input",
+      "path": "c8",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 95,
+      "y": 19,
+      "role": "output",
+      "path": "result",
+      "max": 1,
+      "one": true
+    }
+  ]
+}

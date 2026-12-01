@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "mysticalagriculture:soulstone"
+  },
+  "result": {
+    "id": "mysticalagriculture:soulstone_stairs",
+    "count": 4
+  }
+}

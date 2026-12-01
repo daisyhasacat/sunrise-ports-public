@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:constantan_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:constantan_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:constantan_seeds"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    4,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:diamond",
+      "count": 4
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "minecraft:sweeping_edge",
+  "name": "enchantment.minecraft.sweeping_edge",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:sweeping_edge": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    32,
+    128
+  ],
+  "sized": [
+    {
+      "ingredient": "minecraft:slime_ball",
+      "count": 32
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 99
+    }
+  ],
+  "enchantment": "minecraft:silk_touch",
+  "name": "enchantment.minecraft.silk_touch",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:silk_touch": 1
+      }
+    }
+  }
+}

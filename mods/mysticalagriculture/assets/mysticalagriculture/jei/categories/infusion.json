@@ -1,0 +1,106 @@
+{
+  "id": "mysticalagriculture:infusion",
+  "title": "jei.category.mysticalagriculture.infusion",
+  "icon": "mysticalagriculture:infusion_altar",
+  "catalysts": [
+    "mysticalagriculture:infusion_altar"
+  ],
+  "recipe_type": "mysticalagriculture:infusion",
+  "size": [
+    144,
+    81
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "mysticalagriculture:gui/jei_infusion",
+    "uv": [
+      0,
+      0,
+      144,
+      81
+    ]
+  },
+  "slots": [
+    {
+      "x": 33,
+      "y": 33,
+      "role": "input",
+      "path": "show[0]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 7,
+      "y": 7,
+      "role": "input",
+      "path": "show[1]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 33,
+      "y": 1,
+      "role": "input",
+      "path": "show[2]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 59,
+      "y": 7,
+      "role": "input",
+      "path": "show[3]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 65,
+      "y": 33,
+      "role": "input",
+      "path": "show[4]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 59,
+      "y": 59,
+      "role": "input",
+      "path": "show[5]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 33,
+      "y": 64,
+      "role": "input",
+      "path": "show[6]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 7,
+      "y": 59,
+      "role": "input",
+      "path": "show[7]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 1,
+      "y": 33,
+      "role": "input",
+      "path": "show[8]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 123,
+      "y": 33,
+      "role": "output",
+      "path": "result",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": []
+}

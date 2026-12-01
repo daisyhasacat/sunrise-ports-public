@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:turtle_essence"
+  },
+  "count": 12,
+  "entities": [
+    {
+      "entity": "minecraft:turtle",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:turtle_essence",
+    "count": 12
+  },
+  "eggs": [
+    {
+      "id": "minecraft:turtle_spawn_egg"
+    }
+  ]
+}

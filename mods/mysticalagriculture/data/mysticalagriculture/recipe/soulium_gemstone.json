@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mysticalagriculture:prosperity_gemstone",
+    "mysticalagriculture:soulium_dust",
+    "mysticalagriculture:soulium_dust"
+  ],
+  "result": {
+    "id": "mysticalagriculture:soulium_gemstone"
+  }
+}

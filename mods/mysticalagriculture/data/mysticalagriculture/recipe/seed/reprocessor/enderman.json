@@ -1,0 +1,13 @@
+{
+  "type": "mysticalagriculture:reprocessor",
+  "input": {
+    "item": "mysticalagriculture:enderman_seeds"
+  },
+  "result": {
+    "id": "mysticalagriculture:enderman_essence",
+    "count": 2
+  },
+  "show": [
+    "mysticalagriculture:enderman_seeds"
+  ]
+}

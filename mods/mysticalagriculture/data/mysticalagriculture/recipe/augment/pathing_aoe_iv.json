@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:pathing_aoe_iii_augment"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:diamond_shovel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:diamond_shovel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:diamond_shovel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "minecraft:diamond_shovel"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:pathing_aoe_iv_augment"
+  },
+  "show": [
+    "mysticalagriculture:pathing_aoe_iii_augment",
+    "minecraft:diamond_shovel",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:diamond_shovel",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:diamond_shovel",
+    "mysticalagriculture:imperium_essence",
+    "minecraft:diamond_shovel",
+    "mysticalagriculture:imperium_essence"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "mysticalagriculture:enchanter",
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "mysticalagriculture:experience_essence"
+    }
+  ],
+  "counts": [
+    3,
+    64
+  ],
+  "sized": [
+    {
+      "ingredient": "mysticalagriculture:supremium_essence",
+      "count": 3
+    },
+    {
+      "ingredient": "mysticalagriculture:experience_essence",
+      "count": 64
+    }
+  ],
+  "enchantment": "mysticalagriculture:mystical_enlightenment",
+  "name": "enchantment.mysticalagriculture.mystical_enlightenment",
+  "book": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "mysticalagriculture:mystical_enlightenment": 1
+      }
+    }
+  }
+}

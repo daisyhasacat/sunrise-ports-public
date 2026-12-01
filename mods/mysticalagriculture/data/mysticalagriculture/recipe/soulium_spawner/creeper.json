@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soulium_spawner",
+  "input": {
+    "item": "mysticalagriculture:creeper_essence"
+  },
+  "count": 16,
+  "entities": [
+    {
+      "entity": "minecraft:creeper",
+      "weight": 1
+    }
+  ],
+  "sized": {
+    "ingredient": "mysticalagriculture:creeper_essence",
+    "count": 16
+  },
+  "eggs": [
+    {
+      "id": "minecraft:creeper_spawn_egg"
+    }
+  ]
+}

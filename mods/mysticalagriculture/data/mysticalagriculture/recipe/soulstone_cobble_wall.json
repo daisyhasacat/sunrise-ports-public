@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "mysticalagriculture:soulstone_cobble"
+  },
+  "result": {
+    "id": "mysticalagriculture:soulstone_cobble_wall",
+    "count": 6
+  }
+}

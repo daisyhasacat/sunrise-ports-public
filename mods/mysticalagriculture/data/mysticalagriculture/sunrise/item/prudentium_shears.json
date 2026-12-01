@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:shears",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 2800,
+    "minecraft:enchantable": 14,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:prudentium_ingot"
+    }
+  }
+}

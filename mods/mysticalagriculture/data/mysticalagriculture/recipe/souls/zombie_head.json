@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:zombie_head"
+  },
+  "output": {
+    "type": "mysticalagriculture:zombie",
+    "souls": 3.0
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:zombie",
+        "Souls": 3.0
+      }
+    }
+  },
+  "show": [
+    "minecraft:zombie_head"
+  ]
+}

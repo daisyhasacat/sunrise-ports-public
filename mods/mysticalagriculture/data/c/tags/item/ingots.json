@@ -1,0 +1,36 @@
+{
+  "values": [
+    {
+      "id": "#c:ingots/prosperity",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/inferium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/prudentium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/tertium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/imperium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/supremium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/awakened_supremium",
+      "required": false
+    },
+    {
+      "id": "#c:ingots/soulium",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "template": "minecraft:deepslate_lapis_ore",
+  "properties": {
+    "hardness": 4.5,
+    "explosion_resistance": 3.0,
+    "requires_tool": true
+  }
+}

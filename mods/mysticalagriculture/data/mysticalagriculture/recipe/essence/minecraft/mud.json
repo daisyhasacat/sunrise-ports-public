@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " E ",
+    "EWE",
+    " E "
+  ],
+  "key": {
+    "E": "mysticalagriculture:dirt_essence",
+    "W": "mysticalagriculture:water_essence"
+  },
+  "result": {
+    "id": "minecraft:mud",
+    "count": 12
+  }
+}

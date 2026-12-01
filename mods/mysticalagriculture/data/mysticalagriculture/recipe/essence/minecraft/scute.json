@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "EEE",
+    "E E",
+    "EEE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:turtle_essence"
+  },
+  "result": {
+    "id": "minecraft:turtle_scute",
+    "count": 4
+  }
+}

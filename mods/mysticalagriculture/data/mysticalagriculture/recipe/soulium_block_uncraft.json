@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mysticalagriculture:soulium_block"
+  ],
+  "result": {
+    "id": "mysticalagriculture:soulium_dust",
+    "count": 9
+  }
+}

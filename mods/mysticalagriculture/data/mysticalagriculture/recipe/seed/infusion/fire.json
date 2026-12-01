@@ -1,0 +1,46 @@
+{
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:fire_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "mysticalagriculture:fire_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "mysticalagriculture:fire_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    },
+    {
+      "item": "mysticalagriculture:fire_agglomeratio"
+    },
+    {
+      "item": "mysticalagriculture:inferium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:fire_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "mysticalagriculture:fire_agglomeratio",
+    "mysticalagriculture:inferium_essence",
+    "mysticalagriculture:fire_agglomeratio",
+    "mysticalagriculture:inferium_essence",
+    "mysticalagriculture:fire_agglomeratio",
+    "mysticalagriculture:inferium_essence",
+    "mysticalagriculture:fire_agglomeratio",
+    "mysticalagriculture:inferium_essence"
+  ]
+}

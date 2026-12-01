@@ -1,0 +1,42 @@
+{
+  "id": "mysticalagriculture:soulium_spawner",
+  "title": "jei.category.mysticalagriculture.soulium_spawner",
+  "icon": "mysticalagriculture:soulium_spawner",
+  "catalysts": [
+    "mysticalagriculture:soulium_spawner"
+  ],
+  "recipe_type": "mysticalagriculture:soulium_spawner",
+  "size": [
+    82,
+    26
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "mysticalagriculture:gui/jei_soulium_spawner",
+    "uv": [
+      0,
+      0,
+      82,
+      26
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 5,
+      "role": "input",
+      "path": "sized",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 61,
+      "y": 5,
+      "role": "output",
+      "path": "eggs[*]",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": []
+}

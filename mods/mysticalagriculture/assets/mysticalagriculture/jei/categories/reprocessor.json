@@ -1,0 +1,42 @@
+{
+  "id": "mysticalagriculture:reprocessor",
+  "title": "jei.category.mysticalagriculture.reprocessor",
+  "icon": "mysticalagriculture:seed_reprocessor",
+  "catalysts": [
+    "mysticalagriculture:seed_reprocessor"
+  ],
+  "recipe_type": "mysticalagriculture:reprocessor",
+  "size": [
+    82,
+    26
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "mysticalagriculture:gui/jei_reprocessor",
+    "uv": [
+      0,
+      0,
+      82,
+      26
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 5,
+      "role": "input",
+      "path": "show[0]",
+      "max": 1,
+      "one": true
+    },
+    {
+      "x": 61,
+      "y": 5,
+      "role": "output",
+      "path": "result",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": []
+}

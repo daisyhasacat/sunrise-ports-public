@@ -1,0 +1,16 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"c": "minecraft:gold_block",
+		"d": "minecraft:gold_block"
+	},
+	"pattern": [
+		"dcd",
+		"c c",
+		"dcd"
+	],
+	"result": {
+		"id": "dankstorage:2_to_3"
+	}
+}

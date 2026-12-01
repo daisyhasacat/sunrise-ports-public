@@ -1,0 +1,33 @@
+{
+  "template": "minecraft:netherite_boots",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 1540,
+    "minecraft:enchantable": 18,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:imperium_ingot"
+    },
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:armor",
+        "id": "minecraft:armor.boots",
+        "amount": 5,
+        "operation": "add_value",
+        "slot": "feet"
+      },
+      {
+        "type": "minecraft:armor_toughness",
+        "id": "minecraft:armor.boots",
+        "amount": 2.75,
+        "operation": "add_value",
+        "slot": "feet"
+      }
+    ],
+    "!minecraft:damage_resistant": {},
+    "minecraft:equippable": {
+      "slot": "feet",
+      "asset_id": "mysticalagriculture:imperium",
+      "equip_sound": "minecraft:item.armor.equip_gold"
+    }
+  }
+}

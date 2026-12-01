@@ -1,0 +1,11 @@
+{
+  "template": "minecraft:shears",
+  "max_stack_size": 1,
+  "components": {
+    "minecraft:max_damage": 6000,
+    "minecraft:enchantable": 18,
+    "minecraft:repairable": {
+      "items": "mysticalagriculture:imperium_ingot"
+    }
+  }
+}

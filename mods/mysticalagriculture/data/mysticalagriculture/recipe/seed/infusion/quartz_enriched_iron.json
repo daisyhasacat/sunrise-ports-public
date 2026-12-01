@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "refinedstorage"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "refinedstorage"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    },
+    {
+      "item": "refinedstorage:quartz_enriched_iron"
+    },
+    {
+      "item": "mysticalagriculture:tertium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:quartz_enriched_iron_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "refinedstorage:quartz_enriched_iron",
+    "mysticalagriculture:tertium_essence",
+    "refinedstorage:quartz_enriched_iron",
+    "mysticalagriculture:tertium_essence",
+    "refinedstorage:quartz_enriched_iron",
+    "mysticalagriculture:tertium_essence",
+    "refinedstorage:quartz_enriched_iron",
+    "mysticalagriculture:tertium_essence"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "FGF",
+    "ISI",
+    "FGF"
+  ],
+  "key": {
+    "G": "mysticalagriculture:prudentium_ingot",
+    "I": "mysticalagriculture:prudentium_ingot",
+    "S": "mysticalagriculture:inferium_watering_can",
+    "F": "mysticalagriculture:mystical_fertilizer"
+  },
+  "result": {
+    "id": "mysticalagriculture:prudentium_watering_can"
+  },
+  "transfer": "slot",
+  "transfer_slot": 4
+}

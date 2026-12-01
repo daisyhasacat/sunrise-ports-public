@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "EEE",
+    "   ",
+    "   "
+  ],
+  "key": {
+    "E": "mysticalagriculture:prismarine_essence"
+  },
+  "result": {
+    "id": "minecraft:prismarine_shard",
+    "count": 8
+  }
+}

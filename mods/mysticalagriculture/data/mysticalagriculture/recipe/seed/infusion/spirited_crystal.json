@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "powah"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "powah"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "powah:crystal_spirited"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "powah:crystal_spirited"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "powah:crystal_spirited"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    },
+    {
+      "item": "powah:crystal_spirited"
+    },
+    {
+      "item": "mysticalagriculture:supremium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:spirited_crystal_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "powah:crystal_spirited",
+    "mysticalagriculture:supremium_essence",
+    "powah:crystal_spirited",
+    "mysticalagriculture:supremium_essence",
+    "powah:crystal_spirited",
+    "mysticalagriculture:supremium_essence",
+    "powah:crystal_spirited",
+    "mysticalagriculture:supremium_essence"
+  ]
+}

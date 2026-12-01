@@ -1,0 +1,22 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "item": "minecraft:turtle_scute"
+  },
+  "output": {
+    "type": "mysticalagriculture:turtle",
+    "souls": 0.5
+  },
+  "jar": {
+    "id": "mysticalagriculture:soul_jar",
+    "components": {
+      "minecraft:custom_data": {
+        "Type": "mysticalagriculture:turtle",
+        "Souls": 0.5
+      }
+    }
+  },
+  "show": [
+    "minecraft:turtle_scute"
+  ]
+}

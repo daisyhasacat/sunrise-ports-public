@@ -1,0 +1,15 @@
+{
+  "type": "mysticalagriculture:shaped",
+  "pattern": [
+    "   ",
+    "   ",
+    "EEE"
+  ],
+  "key": {
+    "E": "mysticalagriculture:dye_essence"
+  },
+  "result": {
+    "id": "minecraft:magenta_dye",
+    "count": 6
+  }
+}

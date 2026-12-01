@@ -1,0 +1,61 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "redstone_arsenal"
+        }
+      ]
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "redstone_arsenal"
+    }
+  ],
+  "type": "mysticalagriculture:infusion",
+  "input": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "ingredients": [
+    {
+      "item": "redstone_arsenal:flux_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "redstone_arsenal:flux_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "redstone_arsenal:flux_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    },
+    {
+      "item": "redstone_arsenal:flux_ingot"
+    },
+    {
+      "item": "mysticalagriculture:imperium_essence"
+    }
+  ],
+  "result": {
+    "id": "mysticalagriculture:flux_infused_ingot_seeds"
+  },
+  "show": [
+    "mysticalagriculture:prosperity_seed_base",
+    "redstone_arsenal:flux_ingot",
+    "mysticalagriculture:imperium_essence",
+    "redstone_arsenal:flux_ingot",
+    "mysticalagriculture:imperium_essence",
+    "redstone_arsenal:flux_ingot",
+    "mysticalagriculture:imperium_essence",
+    "redstone_arsenal:flux_ingot",
+    "mysticalagriculture:imperium_essence"
+  ]
+}
