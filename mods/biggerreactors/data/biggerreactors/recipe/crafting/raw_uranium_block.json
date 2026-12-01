@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": "#c:raw_materials/uranium"
+  },
+  "result": {
+    "id": "biggerreactors:raw_uranium_block",
+    "count": 1
+  }
+}

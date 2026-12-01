@@ -1,0 +1,13 @@
+id = "biggerreactors"
+name = "Bigger Reactors (Sunrise)"
+version = "0.6.0"
+description = "A native Sunrise port of Bigger Reactors 0.6.0-beta.10.5: multiblock reactors, turbines and heat exchangers."
+authors = ["RogueLogix (Bigger Reactors)", "Sunrise port"]
+license = "LGPL-2.1-only"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+sunrise = "ba1f24e4ad41246b558230aa665539dc768b1287"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

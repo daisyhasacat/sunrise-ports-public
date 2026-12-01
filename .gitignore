@@ -1,0 +1,5 @@
+/mods/*/target
+/mods/*/.sunrise
+.DS_Store
+__pycache__
+*.smod

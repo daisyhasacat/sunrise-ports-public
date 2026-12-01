@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CDC",
+    "LLL",
+    "CDC"
+  ],
+  "key": {
+    "C": "biggerreactors:heat_exchanger_casing",
+    "L": "#c:ingots/ludicrite",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "biggerreactors:heat_exchanger_terminal",
+    "count": 1
+  }
+}

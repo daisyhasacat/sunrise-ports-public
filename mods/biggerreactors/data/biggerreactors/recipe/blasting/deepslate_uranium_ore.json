@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": "biggerreactors:deepslate_uranium_ore",
+  "result": {
+    "id": "biggerreactors:uranium_ingot"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

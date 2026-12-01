@@ -1,0 +1,51 @@
+# Only ports listed here are ever staged. `ready` ones can be released; the rest say why not.
+[biggerreactors]
+source = "bigger-reactors-sunrise"
+license = "LGPL-2.1-only"
+licenses = ["LICENSE"]
+upstream = "https://github.com/BiggerSeries/BiggerReactors"
+ready = true
+
+[mysticalagriculture]
+source = "mystical-agriculture-sunrise"
+license = "MIT"
+licenses = ["LICENSE"]
+upstream = "https://github.com/BlakeBr0/MysticalAgriculture"
+ready = false
+why = "needs a page screenshot, and Cucumber's MIT notice beside Mystical Agriculture's"
+
+[dankstorage]
+source = "dankstorage-sunrise"
+license = "CC0-1.0"
+licenses = ["licenses/DANK-STORAGE-LICENSE.txt"]
+upstream = "https://github.com/Tfarcenim/Dank-Storage"
+ready = false
+why = "needs a page screenshot and a Cargo.lock"
+
+[bmorph]
+source = "budschie-morph-sunrise"
+license = "MIT"
+licenses = ["LICENSE"]
+upstream = "https://github.com/Budschie/BudschieMorphMod"
+ready = false
+why = "needs a page screenshot; tables of Minecraft mobs and dye colours to check against the registry's policy; README is out of date"
+
+[ae2things]
+source = "ae2things-sunrise"
+license = "MIT"
+licenses = ["LICENSE"]
+upstream = "https://github.com/ProjectET/AE2Things"
+ready = false
+why = "needs AE2 15.4.16's cell API; the registry has 15.4.15, owned by Joeypc6, who would have to take the change"
+
+# Never staged: source folder = reason.
+[refused]
+"mob-grinding-utils-sunrise" = "assets All Rights Reserved"
+"pamhc2foodcore-sunrise" = "All Rights Reserved"
+"pamhc2crops-sunrise" = "All Rights Reserved"
+"pamhc2trees-sunrise" = "All Rights Reserved"
+"pamhc2foodextended-sunrise" = "All Rights Reserved"
+"draconic-sunrise" = "Don't Be a Jerk licence: no republishing"
+"malisis-doors-sunrise" = "All Rights Reserved in part"
+"ae2-sunrise" = "licence allows it, but the registry's ae2 is Joeypc6's: send changes there"
+"mtr-sunrise" = "MIT, but 80 MB (registry limit 64 MiB), unfinished, and upstream names no source for its sounds"

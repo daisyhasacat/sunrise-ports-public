@@ -1,0 +1,13 @@
+{
+  "values": [
+    "biggerreactors:wrench",
+    {
+      "id": "#c:tools/wrench",
+      "required": false
+    },
+    {
+      "id": "#c:wrenches",
+      "required": false
+    }
+  ]
+}

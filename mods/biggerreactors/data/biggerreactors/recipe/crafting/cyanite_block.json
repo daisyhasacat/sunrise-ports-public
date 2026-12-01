@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": "#c:ingots/cyanite"
+  },
+  "result": {
+    "id": "biggerreactors:cyanite_block",
+    "count": 1
+  }
+}

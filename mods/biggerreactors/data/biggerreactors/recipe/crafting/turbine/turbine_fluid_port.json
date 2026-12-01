@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C C",
+    "IVI",
+    "CPC"
+  ],
+  "key": {
+    "C": "biggerreactors:turbine_casing",
+    "I": "minecraft:iron_ingot",
+    "V": "minecraft:bucket",
+    "P": "minecraft:piston"
+  },
+  "result": {
+    "id": "biggerreactors:turbine_fluid_port",
+    "count": 1
+  }
+}

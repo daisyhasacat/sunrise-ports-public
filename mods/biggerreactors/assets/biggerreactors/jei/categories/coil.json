@@ -1,0 +1,91 @@
+{
+  "id": "biggerreactors:coil",
+  "title": "jei.biggerreactors.classic.turbine_coil_block",
+  "icon": "biggerreactors:turbine_terminal",
+  "catalysts": [
+    "biggerreactors:turbine_terminal"
+  ],
+  "recipes": [
+    {
+      "id": "biggerreactors:biggerreactors/ludicrite_block",
+      "block": "biggerreactors:ludicrite_block",
+      "efficiency": "1.15",
+      "extraction": "0.35",
+      "bonus": "1.02"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/copper",
+      "block": "#c:storage_blocks/copper",
+      "efficiency": "0.396",
+      "extraction": "0.12",
+      "bonus": "1.0"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/gold",
+      "block": "#c:storage_blocks/gold",
+      "efficiency": "0.66",
+      "extraction": "0.175",
+      "bonus": "1.0"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/iron",
+      "block": "#c:storage_blocks/iron",
+      "efficiency": "0.33",
+      "extraction": "0.1",
+      "bonus": "1.0"
+    }
+  ],
+  "size": [
+    144,
+    34
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "biggerreactors:gui/jei_common",
+    "uv": [
+      0,
+      6,
+      144,
+      34
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 9,
+      "role": "input",
+      "path": "block",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": [
+    {
+      "x": 34,
+      "y": 0,
+      "text": "jei.biggerreactors.classic.turbine_coil_bonus",
+      "args": [
+        "bonus"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 12,
+      "text": "jei.biggerreactors.classic.turbine_coil_efficiency",
+      "args": [
+        "efficiency"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 24,
+      "text": "jei.biggerreactors.classic.turbine_coil_extraction",
+      "args": [
+        "extraction"
+      ],
+      "color": 4278190080
+    }
+  ]
+}

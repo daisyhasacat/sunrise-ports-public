@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "biggerreactors:raw_uranium_block"
+  ],
+  "result": {
+    "id": "biggerreactors:uranium_chunk",
+    "count": 9
+  }
+}

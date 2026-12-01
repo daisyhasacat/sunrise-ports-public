@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:dusts/uranium",
+    "minecraft:sand"
+  ],
+  "result": {
+    "id": "biggerreactors:cyanite_dust",
+    "count": 1
+  }
+}

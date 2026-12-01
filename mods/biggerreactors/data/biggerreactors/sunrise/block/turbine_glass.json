@@ -1,0 +1,42 @@
+{
+  "template": "minecraft:glass",
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 2.0,
+    "requires_tool": true,
+    "sounds": "minecraft:iron_block",
+    "occludes": false
+  },
+  "state_properties": {
+    "assembled": {
+      "type": "boolean"
+    },
+    "top_connected": {
+      "type": "boolean"
+    },
+    "bottom_connected": {
+      "type": "boolean"
+    },
+    "north_connected": {
+      "type": "boolean"
+    },
+    "south_connected": {
+      "type": "boolean"
+    },
+    "east_connected": {
+      "type": "boolean"
+    },
+    "west_connected": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "assembled": "false",
+    "top_connected": "false",
+    "bottom_connected": "false",
+    "north_connected": "false",
+    "south_connected": "false",
+    "east_connected": "false",
+    "west_connected": "false"
+  }
+}

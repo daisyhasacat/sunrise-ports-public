@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "biggerreactors:uranium_chunk",
+  "result": {
+    "id": "biggerreactors:uranium_ingot"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

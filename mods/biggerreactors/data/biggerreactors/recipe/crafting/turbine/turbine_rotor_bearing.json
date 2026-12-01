@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CSC",
+    "DDD",
+    "CSC"
+  ],
+  "key": {
+    "C": "biggerreactors:turbine_casing",
+    "S": "biggerreactors:turbine_rotor_shaft",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "biggerreactors:turbine_rotor_bearing",
+    "count": 1
+  }
+}

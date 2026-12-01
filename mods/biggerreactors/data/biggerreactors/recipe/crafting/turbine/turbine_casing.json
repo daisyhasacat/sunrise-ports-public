@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "QCQ",
+    "IGI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "#c:ingots/graphite",
+    "Q": "minecraft:quartz",
+    "C": "#c:ingots/cyanite"
+  },
+  "result": {
+    "id": "biggerreactors:turbine_casing",
+    "count": 4
+  }
+}

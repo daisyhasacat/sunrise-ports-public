@@ -1,0 +1,152 @@
+{
+  "id": "biggerreactors:moderator_block",
+  "title": "jei.biggerreactors.classic.reactor_moderator_block",
+  "icon": "biggerreactors:reactor_terminal",
+  "catalysts": [
+    "biggerreactors:reactor_terminal"
+  ],
+  "recipes": [
+    {
+      "id": "biggerreactors:c/storage_blocks/graphite",
+      "block": "#c:storage_blocks/graphite",
+      "absorption": "0.1",
+      "efficiency": "0.5",
+      "moderation": "2.0",
+      "conductivity": "2.0"
+    },
+    {
+      "id": "biggerreactors:biggerreactors/ludicrite_block",
+      "block": "biggerreactors:ludicrite_block",
+      "absorption": "0.6",
+      "efficiency": "0.87",
+      "moderation": "3.0",
+      "conductivity": "3.0"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/copper",
+      "block": "#c:storage_blocks/copper",
+      "absorption": "0.5",
+      "efficiency": "0.75",
+      "moderation": "1.4",
+      "conductivity": "1.0"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/diamond",
+      "block": "#c:storage_blocks/diamond",
+      "absorption": "0.55",
+      "efficiency": "0.85",
+      "moderation": "1.5",
+      "conductivity": "3.0"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/emerald",
+      "block": "#c:storage_blocks/emerald",
+      "absorption": "0.55",
+      "efficiency": "0.85",
+      "moderation": "1.5",
+      "conductivity": "2.5"
+    },
+    {
+      "id": "biggerreactors:minecraft/glass",
+      "block": "minecraft:glass",
+      "absorption": "0.2",
+      "efficiency": "0.25",
+      "moderation": "1.1",
+      "conductivity": "0.3"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/gold",
+      "block": "#c:storage_blocks/gold",
+      "absorption": "0.52",
+      "efficiency": "0.8",
+      "moderation": "1.45",
+      "conductivity": "2.0"
+    },
+    {
+      "id": "biggerreactors:minecraft/ice",
+      "block": "minecraft:ice",
+      "absorption": "0.33",
+      "efficiency": "0.33",
+      "moderation": "1.15",
+      "conductivity": "0.1"
+    },
+    {
+      "id": "biggerreactors:c/storage_blocks/iron",
+      "block": "#c:storage_blocks/iron",
+      "absorption": "0.5",
+      "efficiency": "0.75",
+      "moderation": "1.4",
+      "conductivity": "0.6"
+    },
+    {
+      "id": "biggerreactors:minecraft/snow_block",
+      "block": "minecraft:snow_block",
+      "absorption": "0.15",
+      "efficiency": "0.33",
+      "moderation": "1.05",
+      "conductivity": "0.05"
+    }
+  ],
+  "size": [
+    144,
+    46
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "biggerreactors:gui/jei_common",
+    "uv": [
+      0,
+      0,
+      144,
+      46
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 15,
+      "role": "input",
+      "path": "block",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": [
+    {
+      "x": 34,
+      "y": 0,
+      "text": "jei.biggerreactors.classic.reactor_moderator_moderation",
+      "args": [
+        "moderation"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 12,
+      "text": "jei.biggerreactors.classic.reactor_moderator_absorption",
+      "args": [
+        "absorption"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 24,
+      "text": "jei.biggerreactors.classic.reactor_moderator_conductivity",
+      "args": [
+        "conductivity"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 36,
+      "text": "jei.biggerreactors.classic.reactor_moderator_efficiency",
+      "args": [
+        "efficiency"
+      ],
+      "color": 4278190080
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": "biggerreactors:ludicrite_ingot"
+  },
+  "result": {
+    "id": "biggerreactors:ludicrite_block",
+    "count": 1
+  }
+}

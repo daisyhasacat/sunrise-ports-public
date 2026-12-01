@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IGI",
+    "G G",
+    "IGI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "#c:glass_blocks"
+  },
+  "result": {
+    "id": "biggerreactors:reactor_manifold",
+    "count": 4
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "biggerreactors:ludicrite_block"
+  ],
+  "result": {
+    "id": "biggerreactors:ludicrite_ingot",
+    "count": 9
+  }
+}

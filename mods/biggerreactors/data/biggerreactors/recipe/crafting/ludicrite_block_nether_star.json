@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BPB",
+    "ENE",
+    "BPB"
+  ],
+  "key": {
+    "B": "biggerreactors:blutonium_ingot",
+    "P": "minecraft:ender_pearl",
+    "E": "minecraft:emerald_block",
+    "N": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "biggerreactors:ludicrite_block",
+    "count": 1
+  }
+}

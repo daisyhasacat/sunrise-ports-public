@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CGC",
+    "GRG",
+    "CYC"
+  ],
+  "key": {
+    "C": "biggerreactors:reactor_casing",
+    "Y": "#c:ingots/uranium",
+    "G": "#c:ingots/graphite",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "biggerreactors:reactor_control_rod",
+    "count": 1
+  }
+}

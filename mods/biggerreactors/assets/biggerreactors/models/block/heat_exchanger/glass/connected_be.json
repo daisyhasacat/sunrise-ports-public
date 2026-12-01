@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "up": "biggerreactors:block/heat_exchanger/glass/glass_connected_r",
+    "down": "biggerreactors:block/transparent",
+    "north": "biggerreactors:block/heat_exchanger/glass/glass_connected_bl",
+    "south": "biggerreactors:block/heat_exchanger/glass/glass_connected_br",
+    "east": "biggerreactors:block/transparent",
+    "west": "biggerreactors:block/heat_exchanger/glass/glass_connected_b",
+    "particle": "biggerreactors:block/heat_exchanger/glass/glass_connected_none"
+  }
+}

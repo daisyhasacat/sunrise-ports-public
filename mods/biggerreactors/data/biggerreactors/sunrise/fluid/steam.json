@@ -1,0 +1,6 @@
+{
+  "sprite": "biggerreactors:block/fluid/steam_still",
+  "temperature": 300,
+  "density": -1000,
+  "viscosity": 1000
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CIC",
+    "PFP",
+    "CRC"
+  ],
+  "key": {
+    "C": "biggerreactors:reactor_casing",
+    "I": "minecraft:iron_ingot",
+    "F": "biggerreactors:reactor_fuel_rod",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "biggerreactors:cyanite_reprocessor",
+    "count": 1
+  }
+}

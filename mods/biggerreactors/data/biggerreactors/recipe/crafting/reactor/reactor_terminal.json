@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C C",
+    "YDY",
+    "CRC"
+  ],
+  "key": {
+    "C": "biggerreactors:reactor_casing",
+    "Y": "#c:ingots/uranium",
+    "R": "minecraft:redstone",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "biggerreactors:reactor_terminal",
+    "count": 1
+  }
+}

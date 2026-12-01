@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GCG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "C": "biggerreactors:reactor_casing"
+  },
+  "result": {
+    "id": "biggerreactors:reactor_glass",
+    "count": 1
+  }
+}

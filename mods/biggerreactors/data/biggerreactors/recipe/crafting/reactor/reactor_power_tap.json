@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CRC",
+    "R R",
+    "CRC"
+  ],
+  "key": {
+    "C": "biggerreactors:reactor_casing",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "biggerreactors:reactor_power_tap",
+    "count": 1
+  }
+}

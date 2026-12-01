@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "III",
+    "III"
+  ],
+  "key": {
+    "I": "biggerreactors:blutonium_ingot"
+  },
+  "result": {
+    "id": "biggerreactors:blutonium_block",
+    "count": 1
+  }
+}

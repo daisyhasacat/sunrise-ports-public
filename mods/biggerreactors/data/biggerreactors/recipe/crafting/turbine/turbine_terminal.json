@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C C",
+    "BDB",
+    "C C"
+  ],
+  "key": {
+    "C": "biggerreactors:turbine_casing",
+    "B": "biggerreactors:blutonium_ingot",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "biggerreactors:turbine_terminal",
+    "count": 1
+  }
+}

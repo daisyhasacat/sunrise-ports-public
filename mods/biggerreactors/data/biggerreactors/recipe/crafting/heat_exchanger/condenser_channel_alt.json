@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C"
+  ],
+  "key": {
+    "C": "biggerreactors:heat_exchanger_evaporator_channel"
+  },
+  "result": {
+    "id": "biggerreactors:heat_exchanger_condenser_channel",
+    "count": 1
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "biggerreactors:moderator_fluid",
+  "title": "jei.biggerreactors.classic.reactor_moderator_fluid",
+  "icon": "biggerreactors:reactor_terminal",
+  "catalysts": [
+    "biggerreactors:reactor_terminal"
+  ],
+  "recipes": [
+    {
+      "id": "biggerreactors:allthemodium/molten_allthemodium",
+      "block": "allthemodium:molten_allthemodium_bucket",
+      "absorption": "0.66",
+      "efficiency": "0.9",
+      "moderation": "3.5",
+      "conductivity": "3.5"
+    },
+    {
+      "id": "biggerreactors:allthemodium/molten_unobtainium",
+      "block": "allthemodium:molten_unobtainium_bucket",
+      "absorption": "0.95",
+      "efficiency": "0.82",
+      "moderation": "2.0",
+      "conductivity": "5.0"
+    },
+    {
+      "id": "biggerreactors:allthemodium/molten_vibranium",
+      "block": "allthemodium:molten_vibranium_bucket",
+      "absorption": "0.15",
+      "efficiency": "0.75",
+      "moderation": "8.0",
+      "conductivity": "4.0"
+    },
+    {
+      "id": "biggerreactors:allthemodium/vapor_allthemodium",
+      "block": "allthemodium:vapor_allthemodium_bucket",
+      "absorption": "0.66",
+      "efficiency": "0.9",
+      "moderation": "3.5",
+      "conductivity": "3.5"
+    },
+    {
+      "id": "biggerreactors:allthemodium/vapor_unobtainium",
+      "block": "allthemodium:vapor_unobtainium_bucket",
+      "absorption": "0.95",
+      "efficiency": "0.82",
+      "moderation": "2.0",
+      "conductivity": "5.0"
+    },
+    {
+      "id": "biggerreactors:allthemodium/vapor_vibranium",
+      "block": "allthemodium:vapor_vibranium_bucket",
+      "absorption": "0.15",
+      "efficiency": "0.75",
+      "moderation": "8.0",
+      "conductivity": "4.0"
+    },
+    {
+      "id": "biggerreactors:biggerreactors/liquid_obsidian",
+      "block": "biggerreactors:liquid_obsidian_bucket",
+      "absorption": "0.3",
+      "efficiency": "0.7",
+      "moderation": "1.35",
+      "conductivity": "0.75"
+    },
+    {
+      "id": "biggerreactors:minecraft/lava",
+      "block": "minecraft:lava_bucket",
+      "absorption": "0.33",
+      "efficiency": "0.33",
+      "moderation": "1.15",
+      "conductivity": "0.7"
+    },
+    {
+      "id": "biggerreactors:minecraft/water",
+      "block": "minecraft:water_bucket",
+      "absorption": "0.33",
+      "efficiency": "0.5",
+      "moderation": "1.33",
+      "conductivity": "0.1"
+    }
+  ],
+  "size": [
+    144,
+    46
+  ],
+  "shapeless": false,
+  "background": {
+    "sprite": "biggerreactors:gui/jei_common",
+    "uv": [
+      0,
+      0,
+      144,
+      46
+    ]
+  },
+  "slots": [
+    {
+      "x": 1,
+      "y": 15,
+      "role": "input",
+      "path": "block",
+      "max": 1,
+      "one": true
+    }
+  ],
+  "texts": [
+    {
+      "x": 34,
+      "y": 0,
+      "text": "jei.biggerreactors.classic.reactor_moderator_moderation",
+      "args": [
+        "moderation"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 12,
+      "text": "jei.biggerreactors.classic.reactor_moderator_absorption",
+      "args": [
+        "absorption"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 24,
+      "text": "jei.biggerreactors.classic.reactor_moderator_conductivity",
+      "args": [
+        "conductivity"
+      ],
+      "color": 4278190080
+    },
+    {
+      "x": 34,
+      "y": 36,
+      "text": "jei.biggerreactors.classic.reactor_moderator_efficiency",
+      "args": [
+        "efficiency"
+      ],
+      "color": 4278190080
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "C C",
+    " V ",
+    "CPC"
+  ],
+  "key": {
+    "C": "biggerreactors:reactor_casing",
+    "V": "#c:chests/wooden",
+    "P": "minecraft:piston"
+  },
+  "result": {
+    "id": "biggerreactors:reactor_access_port",
+    "count": 1
+  }
+}

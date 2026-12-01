@@ -1,0 +1,37 @@
+{
+  "template": "minecraft:iron_block",
+  "properties": {
+    "hardness": 2.0,
+    "explosion_resistance": 10.0,
+    "requires_tool": true,
+    "sounds": "minecraft:iron_block"
+  },
+  "state_properties": {
+    "assembled": {
+      "type": "boolean"
+    },
+    "facing": {
+      "type": "enum",
+      "values": [
+        "down",
+        "up",
+        "north",
+        "south",
+        "west",
+        "east"
+      ]
+    },
+    "port_direction": {
+      "type": "boolean"
+    },
+    "condenser": {
+      "type": "boolean"
+    }
+  },
+  "default_state": {
+    "assembled": "false",
+    "facing": "up",
+    "port_direction": "true",
+    "condenser": "false"
+  }
+}

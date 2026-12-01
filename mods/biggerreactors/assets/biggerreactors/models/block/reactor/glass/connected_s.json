@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "up": "biggerreactors:block/reactor/glass/connected_b",
+    "down": "biggerreactors:block/reactor/glass/connected_t",
+    "north": "biggerreactors:block/reactor/glass/connected_none",
+    "south": "biggerreactors:block/transparent",
+    "east": "biggerreactors:block/reactor/glass/connected_l",
+    "west": "biggerreactors:block/reactor/glass/connected_r",
+    "particle": "biggerreactors:block/reactor/glass/connected_none"
+  }
+}

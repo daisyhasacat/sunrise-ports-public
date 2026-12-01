@@ -1,0 +1,14 @@
+summary = "Multiblock reactors, turbines and heat exchangers, with upstream's own physics."
+description = """
+A native Sunrise port of Bigger Reactors 0.6.0-beta.10.5 by RogueLogix (LGPL 2.1).
+
+Build reactors from 3x3x3 to 128x192x128, passively cooled for power or actively cooled for steam, turbines with a turning rotor, and heat exchangers. Control rods, redstone ports, waste reprocessing and every moderator and coil are here; moderators and coils from other mods work through common tags.
+
+Not ported: ComputerCraft ports (they are plain walls) and Mekanism gases. Differences from Java are listed in PARITY.md. This port was written with AI assistance and is not affiliated with the original authors.
+"""
+categories = ["technology"]
+homepage = "https://github.com/BiggerSeries/BiggerReactors"
+
+[[screenshots]]
+path = "page/turbine.png"
+caption = "A turbine's rotor behind its glass"

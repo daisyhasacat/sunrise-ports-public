@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "assembled=false": {
+      "model": "biggerreactors:block/turbine/terminal/off"
+    },
+    "assembled=true,turbinestate=active": {
+      "model": "biggerreactors:block/turbine/terminal/active"
+    },
+    "assembled=true,turbinestate=inactive": {
+      "model": "biggerreactors:block/turbine/terminal/idle"
+    }
+  }
+}
